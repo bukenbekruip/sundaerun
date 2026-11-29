@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "refreshedAt": "2026-11-28T12:55:31.022Z",
+  "refreshedAt": "2026-11-29T13:16:37.499Z",
   "coverage": {
     "internationalSeries": [
       "f1",
@@ -21,8 +21,8 @@
       "url": "https://www.formula1.com/en/racing/2026",
       "scope": "international",
       "series": "f1",
-      "checkedAt": "2026-11-28T12:55:31.022Z",
-      "lastSuccessAt": "2026-11-28T12:55:31.022Z",
+      "checkedAt": "2026-11-29T13:16:37.499Z",
+      "lastSuccessAt": "2026-11-29T13:16:37.499Z",
       "status": "ok",
       "parsed": 23
     },
@@ -32,7 +32,7 @@
       "url": "https://www.motogp.com/en/calendar",
       "scope": "international",
       "series": "motogp",
-      "checkedAt": "2026-11-28T12:55:31.022Z",
+      "checkedAt": "2026-11-29T13:16:37.499Z",
       "lastSuccessAt": "2026-11-08T11:14:37.727Z",
       "status": "unavailable",
       "parsed": 0
@@ -43,10 +43,10 @@
       "url": "https://www.wrc.com/en/calendar",
       "scope": "international",
       "series": "wrc",
-      "checkedAt": "2026-11-28T12:55:31.022Z",
-      "lastSuccessAt": "2026-11-27T13:47:01.106Z",
-      "status": "unavailable",
-      "parsed": 0
+      "checkedAt": "2026-11-29T13:16:37.499Z",
+      "lastSuccessAt": "2026-11-29T13:16:37.499Z",
+      "status": "ok",
+      "parsed": 15
     },
     {
       "id": "wec",
@@ -54,10 +54,10 @@
       "url": "https://www.fiawec.com/",
       "scope": "international",
       "series": "wec",
-      "checkedAt": "2026-11-28T12:55:31.022Z",
+      "checkedAt": "2026-11-29T13:16:37.499Z",
       "lastSuccessAt": "2026-11-28T12:55:31.022Z",
-      "status": "ok",
-      "parsed": 9
+      "status": "unavailable",
+      "parsed": 0
     },
     {
       "id": "msa",
@@ -65,10 +65,10 @@
       "url": "https://www.motorsport.co.za/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-11-28T12:55:31.022Z",
-      "lastSuccessAt": "2026-11-28T12:55:31.022Z",
+      "checkedAt": "2026-11-29T13:16:37.499Z",
+      "lastSuccessAt": "2026-11-29T13:16:37.499Z",
       "status": "ok",
-      "parsed": 82
+      "parsed": 41
     },
     {
       "id": "zwartkops",
@@ -76,8 +76,8 @@
       "url": "https://www.zwartkops.co.za/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-11-28T12:55:31.022Z",
-      "lastSuccessAt": "2026-11-28T12:55:31.022Z",
+      "checkedAt": "2026-11-29T13:16:37.499Z",
+      "lastSuccessAt": "2026-11-29T13:16:37.499Z",
       "status": "ok",
       "parsed": 4
     },
@@ -87,10 +87,10 @@
       "url": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-11-28T12:55:31.022Z",
-      "lastSuccessAt": "2026-11-27T13:47:01.106Z",
-      "status": "unavailable",
-      "parsed": 0
+      "checkedAt": "2026-11-29T13:16:37.499Z",
+      "lastSuccessAt": "2026-11-29T13:16:37.499Z",
+      "status": "ok",
+      "parsed": 10
     }
   ],
   "events": [
@@ -112,7 +112,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2026",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "982d2356754843d04d107a7c",
@@ -135,66 +135,6 @@
       "verifiedAt": "2026-11-08T11:14:37.727Z"
     },
     {
-      "id": "ddebb8e0574355baba8f8f95",
-      "title": "AKMC KARTING CLUB CHAMPIONSHIP",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "venue": "CELSO SCRIBANTE",
-      "city": "",
-      "province": "Eastern Cape",
-      "country": "ZA",
-      "organizer": "AKMC",
-      "category": "karting",
-      "scope": "south-africa",
-      "series": "",
-      "status": "scheduled",
-      "url": "https://www.motorsport.co.za/event/akmc-karting-special-round/",
-      "sourceId": "msa",
-      "sourceName": "Motorsport South Africa",
-      "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
-    },
-    {
-      "id": "bbe02634b875fb34fa43e4d0",
-      "title": "BOSVELD RACEWAY CLUB CHAMPIONSHIP",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "venue": "BOSVELD RACEWAY, MOKOPANE",
-      "city": "",
-      "province": "Limpopo",
-      "country": "ZA",
-      "organizer": "SSP-BOSVELD",
-      "category": "racing",
-      "scope": "south-africa",
-      "series": "",
-      "status": "scheduled",
-      "url": "https://www.motorsport.co.za/event/bosveld-raceway-club-championship-2/",
-      "sourceId": "msa",
-      "sourceName": "Motorsport South Africa",
-      "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
-    },
-    {
-      "id": "c056cc62e2e982137d5877e8",
-      "title": "CLUB ROTAX KARTING INCL TILLOTSON",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "venue": "ZWARTKOPS KART CIRCUIT",
-      "city": "",
-      "province": "Gauteng",
-      "country": "ZA",
-      "organizer": "RKC",
-      "category": "karting",
-      "scope": "south-africa",
-      "series": "",
-      "status": "scheduled",
-      "url": "https://www.motorsport.co.za/event/club-rotax-karting-incl-tillotson/",
-      "sourceId": "msa",
-      "sourceName": "Motorsport South Africa",
-      "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
-    },
-    {
       "id": "298aec3cd365b263ea04707a",
       "title": "INNER CITY ENDURO (ICE)",
       "startDate": "2026-11-28",
@@ -203,7 +143,7 @@
       "city": "",
       "province": "Eastern Cape",
       "country": "ZA",
-      "organizer": "",
+      "organizer": "RED CHERRY EVENTS / ROVER",
       "category": "bikes",
       "scope": "south-africa",
       "series": "",
@@ -212,127 +152,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
-    },
-    {
-      "id": "ff96f8b8861c6bc05750a3e9",
-      "title": "KAWASAKI ZX10 TRACK DAY",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "venue": "EAST LONDON GRAND PRIX CIRCUIT",
-      "city": "",
-      "province": "Eastern Cape",
-      "country": "ZA",
-      "organizer": "KAWASAKI ZX10",
-      "category": "trackday",
-      "scope": "south-africa",
-      "series": "",
-      "status": "scheduled",
-      "url": "https://www.motorsport.co.za/event/kawasaki-zx10-track-day-3/",
-      "sourceId": "msa",
-      "sourceName": "Motorsport South Africa",
-      "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
-    },
-    {
-      "id": "bbe04de91e921d59d30e7605",
-      "title": "MSA NATIONAL AWARDS FUNCTION",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "venue": "THABA ECHO HOTEL",
-      "city": "",
-      "province": "Gauteng",
-      "country": "ZA",
-      "organizer": "MSA",
-      "category": "racing",
-      "scope": "south-africa",
-      "series": "",
-      "status": "scheduled",
-      "url": "https://www.motorsport.co.za/event/msa-national-awards-function-2/",
-      "sourceId": "msa",
-      "sourceName": "Motorsport South Africa",
-      "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
-    },
-    {
-      "id": "0a54d2d8ed016895fc91fc2d",
-      "title": "PEOTR CLUB OVAL DIRT CHAMPIONSHIP",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "venue": "MISSION ROAD, GREENBUSHES, GQEBERHA",
-      "city": "",
-      "province": "Eastern Cape",
-      "country": "ZA",
-      "organizer": "DO4SA-PEOTR",
-      "category": "racing",
-      "scope": "south-africa",
-      "series": "",
-      "status": "scheduled",
-      "url": "https://www.motorsport.co.za/event/peotr-club-oval-dirt-championship-7/",
-      "sourceId": "msa",
-      "sourceName": "Motorsport South Africa",
-      "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
-    },
-    {
-      "id": "1d3e0306e6a70503634719f1",
-      "title": "REDSTAR CIRCUIT MOTORCYCLES & MSA SHORT CIRCUIT GP SERIES",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "venue": "REDSTAR RACEWAY",
-      "city": "",
-      "province": "Mpumalanga",
-      "country": "ZA",
-      "organizer": "RSR",
-      "category": "bikes",
-      "scope": "south-africa",
-      "series": "",
-      "status": "scheduled",
-      "url": "https://www.motorsport.co.za/event/redstar-circuit-motorcycles-msa-short-circuit-gp-series-2/",
-      "sourceId": "msa",
-      "sourceName": "Motorsport South Africa",
-      "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
-    },
-    {
-      "id": "ed2305cc45cbf04773ab49be",
-      "title": "RICHARDS BAY CLUB CHAMPIONSHIP",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "venue": "CERAMIC CURVE, RICHARDS BAY CENTRAL, RICHARDS BAY",
-      "city": "",
-      "province": "Gauteng",
-      "country": "ZA",
-      "organizer": "SSP-RICHARDS BAY",
-      "category": "racing",
-      "scope": "south-africa",
-      "series": "",
-      "status": "scheduled",
-      "url": "https://www.motorsport.co.za/event/richards-bay-club-championship-2/",
-      "sourceId": "msa",
-      "sourceName": "Motorsport South Africa",
-      "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
-    },
-    {
-      "id": "a29be58d4d8cd30b83e2399e",
-      "title": "TMSC DRAG RACING",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-28",
-      "venue": "TARLTON INTERNATIONAL RACEWAY",
-      "city": "",
-      "province": "Gauteng",
-      "country": "ZA",
-      "organizer": "TMSC",
-      "category": "drag",
-      "scope": "south-africa",
-      "series": "",
-      "status": "scheduled",
-      "url": "https://www.motorsport.co.za/event/tmsc-drag-racing-6/",
-      "sourceId": "msa",
-      "sourceName": "Motorsport South Africa",
-      "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "54aace409cf5728fa13660cc",
@@ -352,7 +172,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "dadc2b4332ce79b6d08faf15",
@@ -372,18 +192,18 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2026",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "a21ee5b17c006bc5c71a4b61",
       "title": "BSCA CHALLENGE",
       "startDate": "2026-12-05",
       "endDate": "2026-12-05",
-      "venue": "SUMMERPRIDE SHOWGROUNDS, EAST LONDON, EC",
+      "venue": "SUMMERPRIDE SHOWGROUNDS, EAST LONDON",
       "city": "",
       "province": "Eastern Cape",
       "country": "ZA",
-      "organizer": "",
+      "organizer": "DO4SA-BSCA",
       "category": "racing",
       "scope": "south-africa",
       "series": "",
@@ -392,18 +212,18 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "72b92e3f6c22643e1ad3fa63",
       "title": "CAPE HELL DRIVERS CLUB CHAMPIONSHIP",
       "startDate": "2026-12-05",
       "endDate": "2026-12-05",
-      "venue": "KILLARNEY OVAL TRACK, WC",
+      "venue": "KILLARNEY OVAL TRACK",
       "city": "",
       "province": "Western Cape",
       "country": "ZA",
-      "organizer": "",
+      "organizer": "SSP-CHD",
       "category": "racing",
       "scope": "south-africa",
       "series": "",
@@ -412,7 +232,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "3988f69ccb0751764075b651",
@@ -432,18 +252,18 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "ad72020015e2d21d07d0476f",
       "title": "MAHEM RACEWAY CLUB CHAMPIONSHIP",
       "startDate": "2026-12-05",
       "endDate": "2026-12-05",
-      "venue": "MAHEM RACEWAY, ZANDFONTEIN, PRETORIA, GP",
+      "venue": "MAHEM RACEWAY, ZANDFONTEIN, PRETORIA",
       "city": "",
       "province": "Gauteng",
       "country": "ZA",
-      "organizer": "",
+      "organizer": "SSP-MAHEM RW",
       "category": "racing",
       "scope": "south-africa",
       "series": "",
@@ -452,7 +272,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "3b408034d7a063bfdee789f7",
@@ -472,7 +292,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "224f56c093dec4f735b6b22d",
@@ -492,18 +312,18 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "2ee7b0ccc46c1bf9a542a8a1",
       "title": "8HR 150cc MOTORCYCLE ENDURANCE",
       "startDate": "2026-12-11",
       "endDate": "2026-12-12",
-      "venue": "KILLARNEY INTERNATIONAL RACEWAY, WC",
+      "venue": "KILLARNEY INTERNATIONAL RACEWAY",
       "city": "",
       "province": "Western Cape",
       "country": "ZA",
-      "organizer": "",
+      "organizer": "WPMC/SC",
       "category": "bikes",
       "scope": "south-africa",
       "series": "",
@@ -512,7 +332,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "4ca0f83c60bfc24bb307737c",
@@ -532,18 +352,18 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "4e078a940d1690ad27cedcc1",
       "title": "FS REGIONAL & SPS CLUB OVAL DIRT CHAMPIONSHIPS",
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
-      "venue": "SCHOEMANSPARK SPEEDWAY, MAZELSPOORT ROAD, BLOEMFONTEIN, FS",
+      "venue": "SCHOEMANSPARK SPEEDWAY, MAZELSPOORT ROAD, BLOEMFONTEIN",
       "city": "",
       "province": "Free State",
       "country": "ZA",
-      "organizer": "",
+      "organizer": "DO4SA-SPS",
       "category": "racing",
       "scope": "south-africa",
       "series": "",
@@ -552,18 +372,18 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "d90aae3e4dec2a038df6baeb",
       "title": "ROCK RACEWAY CLUB CHAMPIONSHIP",
       "startDate": "2026-12-12",
       "endDate": "2026-12-12",
-      "venue": "ROCK RACEWAY, BRAKPAN, GP",
+      "venue": "ROCK RACEWAY, BRAKPAN",
       "city": "",
       "province": "Gauteng",
       "country": "ZA",
-      "organizer": "",
+      "organizer": "SSP-ROCK RW",
       "category": "racing",
       "scope": "south-africa",
       "series": "",
@@ -572,7 +392,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "6bad2c8e36d592e363543945",
@@ -592,7 +412,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "647a847ad8af765907823e20",
@@ -612,7 +432,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "527245f3fee506253437fb95",
@@ -632,7 +452,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "baafeeaecaa9ea825708f865",
@@ -652,7 +472,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "e4f754fa8939245354f1fbc0",
@@ -672,7 +492,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "465bef77224c07fdfdea49c9",
@@ -692,7 +512,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "ca4ccc56a5b85c15be1a7f88",
@@ -712,7 +532,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "11b99254dc1dc85a8c7f1022",
@@ -732,7 +552,7 @@
       "sourceId": "zwartkops",
       "sourceName": "Zwartkops Raceway",
       "sourceUrl": "https://www.zwartkops.co.za/events/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "3cb18286b3913e1b859156e7",
@@ -752,7 +572,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "757246969c4f277153e31500",
@@ -772,7 +592,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "bc4ede99221f794f84faca74",
@@ -792,7 +612,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "6d73d893b828a3f321c5a920",
@@ -832,7 +652,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "d9d89bc8022abfd696f7cccc",
@@ -892,7 +712,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "fa5124237da60f107fc154a2",
@@ -932,7 +752,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "74196d0bb3f8006aeaee74f2",
@@ -972,7 +792,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "bf3c306b2ff7990f1e85706b",
@@ -992,7 +812,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "85057477a28d86ca618ce433",
@@ -1032,7 +852,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "94947138371c63e02b0a3f55",
@@ -1052,7 +872,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "a884d605dcf046414da7639f",
@@ -1072,7 +892,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "0c25dbf8857ca6a7c6cc620a",
@@ -1132,7 +952,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "57a15e83812f44791d1f0fdb",
@@ -1152,7 +972,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "d24eb59b516979b7c9931713",
@@ -1192,7 +1012,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     },
     {
       "id": "e1c4dca5b975e6e043f836a3",
@@ -1212,7 +1032,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-27T13:47:01.106Z"
+      "verifiedAt": "2026-11-29T13:16:37.499Z"
     }
   ]
 }
