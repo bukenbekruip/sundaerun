@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "refreshedAt": "2026-11-29T13:16:37.499Z",
+  "refreshedAt": "2026-11-30T15:16:30.192Z",
   "coverage": {
     "internationalSeries": [
       "f1",
@@ -21,8 +21,8 @@
       "url": "https://www.formula1.com/en/racing/2026",
       "scope": "international",
       "series": "f1",
-      "checkedAt": "2026-11-29T13:16:37.499Z",
-      "lastSuccessAt": "2026-11-29T13:16:37.499Z",
+      "checkedAt": "2026-11-30T15:16:30.192Z",
+      "lastSuccessAt": "2026-11-30T15:16:30.192Z",
       "status": "ok",
       "parsed": 23
     },
@@ -32,10 +32,10 @@
       "url": "https://www.motogp.com/en/calendar",
       "scope": "international",
       "series": "motogp",
-      "checkedAt": "2026-11-29T13:16:37.499Z",
-      "lastSuccessAt": "2026-11-08T11:14:37.727Z",
-      "status": "unavailable",
-      "parsed": 0
+      "checkedAt": "2026-11-30T15:16:30.192Z",
+      "lastSuccessAt": "2026-11-30T15:16:30.192Z",
+      "status": "ok",
+      "parsed": 10
     },
     {
       "id": "wrc",
@@ -43,8 +43,8 @@
       "url": "https://www.wrc.com/en/calendar",
       "scope": "international",
       "series": "wrc",
-      "checkedAt": "2026-11-29T13:16:37.499Z",
-      "lastSuccessAt": "2026-11-29T13:16:37.499Z",
+      "checkedAt": "2026-11-30T15:16:30.192Z",
+      "lastSuccessAt": "2026-11-30T15:16:30.192Z",
       "status": "ok",
       "parsed": 15
     },
@@ -54,10 +54,10 @@
       "url": "https://www.fiawec.com/",
       "scope": "international",
       "series": "wec",
-      "checkedAt": "2026-11-29T13:16:37.499Z",
-      "lastSuccessAt": "2026-11-28T12:55:31.022Z",
-      "status": "unavailable",
-      "parsed": 0
+      "checkedAt": "2026-11-30T15:16:30.192Z",
+      "lastSuccessAt": "2026-11-30T15:16:30.192Z",
+      "status": "ok",
+      "parsed": 9
     },
     {
       "id": "msa",
@@ -65,10 +65,10 @@
       "url": "https://www.motorsport.co.za/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-11-29T13:16:37.499Z",
-      "lastSuccessAt": "2026-11-29T13:16:37.499Z",
+      "checkedAt": "2026-11-30T15:16:30.192Z",
+      "lastSuccessAt": "2026-11-30T15:16:30.192Z",
       "status": "ok",
-      "parsed": 41
+      "parsed": 37
     },
     {
       "id": "zwartkops",
@@ -76,8 +76,8 @@
       "url": "https://www.zwartkops.co.za/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-11-29T13:16:37.499Z",
-      "lastSuccessAt": "2026-11-29T13:16:37.499Z",
+      "checkedAt": "2026-11-30T15:16:30.192Z",
+      "lastSuccessAt": "2026-11-30T15:16:30.192Z",
       "status": "ok",
       "parsed": 4
     },
@@ -87,73 +87,13 @@
       "url": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-11-29T13:16:37.499Z",
-      "lastSuccessAt": "2026-11-29T13:16:37.499Z",
+      "checkedAt": "2026-11-30T15:16:30.192Z",
+      "lastSuccessAt": "2026-11-30T15:16:30.192Z",
       "status": "ok",
       "parsed": 10
     }
   ],
   "events": [
-    {
-      "id": "1fd2558fa7a2ad13a008da28",
-      "title": "FORMULA 1 QATAR AIRWAYS QATAR GRAND PRIX 2026",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-29",
-      "venue": "Qatar",
-      "city": "",
-      "province": "",
-      "country": "Qatar",
-      "organizer": "Formula 1",
-      "category": "racing",
-      "scope": "international",
-      "series": "f1",
-      "status": "scheduled",
-      "url": "https://www.formula1.com/en/racing/2026/qatar",
-      "sourceId": "f1",
-      "sourceName": "Formula 1",
-      "sourceUrl": "https://www.formula1.com/en/racing/2026",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
-    },
-    {
-      "id": "982d2356754843d04d107a7c",
-      "title": "MotoGP — VALENCIA",
-      "startDate": "2026-11-27",
-      "endDate": "2026-11-29",
-      "venue": "VALENCIA",
-      "city": "",
-      "province": "",
-      "country": "VALENCIA",
-      "organizer": "MotoGP",
-      "category": "bikes",
-      "scope": "international",
-      "series": "motogp",
-      "status": "scheduled",
-      "url": "https://www.motogp.com/en/calendar",
-      "sourceId": "motogp",
-      "sourceName": "MotoGP",
-      "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-11-08T11:14:37.727Z"
-    },
-    {
-      "id": "298aec3cd365b263ea04707a",
-      "title": "INNER CITY ENDURO (ICE)",
-      "startDate": "2026-11-28",
-      "endDate": "2026-11-29",
-      "venue": "BAAKENS VALLEY, GQEBERHA",
-      "city": "",
-      "province": "Eastern Cape",
-      "country": "ZA",
-      "organizer": "RED CHERRY EVENTS / ROVER",
-      "category": "bikes",
-      "scope": "south-africa",
-      "series": "",
-      "status": "scheduled",
-      "url": "https://www.motorsport.co.za/event/inner-city-enduro-ice-2/",
-      "sourceId": "msa",
-      "sourceName": "Motorsport South Africa",
-      "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
-    },
     {
       "id": "54aace409cf5728fa13660cc",
       "title": "MSA NR REGIONAL AWARDS",
@@ -172,7 +112,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "dadc2b4332ce79b6d08faf15",
@@ -192,7 +132,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2026",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "a21ee5b17c006bc5c71a4b61",
@@ -212,7 +152,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "72b92e3f6c22643e1ad3fa63",
@@ -232,7 +172,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "3988f69ccb0751764075b651",
@@ -252,7 +192,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "ad72020015e2d21d07d0476f",
@@ -272,7 +212,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "3b408034d7a063bfdee789f7",
@@ -292,7 +232,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "224f56c093dec4f735b6b22d",
@@ -312,7 +252,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "2ee7b0ccc46c1bf9a542a8a1",
@@ -332,7 +272,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "4ca0f83c60bfc24bb307737c",
@@ -352,7 +292,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "4e078a940d1690ad27cedcc1",
@@ -372,7 +312,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "d90aae3e4dec2a038df6baeb",
@@ -392,7 +332,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "6bad2c8e36d592e363543945",
@@ -412,7 +352,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "647a847ad8af765907823e20",
@@ -432,7 +372,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "527245f3fee506253437fb95",
@@ -452,7 +392,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "baafeeaecaa9ea825708f865",
@@ -472,7 +412,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "e4f754fa8939245354f1fbc0",
@@ -492,7 +432,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "465bef77224c07fdfdea49c9",
@@ -512,7 +452,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "ca4ccc56a5b85c15be1a7f88",
@@ -532,7 +472,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "11b99254dc1dc85a8c7f1022",
@@ -552,7 +492,7 @@
       "sourceId": "zwartkops",
       "sourceName": "Zwartkops Raceway",
       "sourceUrl": "https://www.zwartkops.co.za/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "3cb18286b3913e1b859156e7",
@@ -572,7 +512,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "757246969c4f277153e31500",
@@ -592,7 +532,27 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
+    },
+    {
+      "id": "62e5c97be0fec065e80df66b",
+      "title": "MotoGP — THAILAND",
+      "startDate": "2027-03-05",
+      "endDate": "2027-03-07",
+      "venue": "THAILAND",
+      "city": "",
+      "province": "",
+      "country": "THAILAND",
+      "organizer": "MotoGP",
+      "category": "bikes",
+      "scope": "international",
+      "series": "motogp",
+      "status": "scheduled",
+      "url": "https://www.motogp.com/en/calendar",
+      "sourceId": "motogp",
+      "sourceName": "MotoGP",
+      "sourceUrl": "https://www.motogp.com/en/calendar",
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "bc4ede99221f794f84faca74",
@@ -612,7 +572,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "6d73d893b828a3f321c5a920",
@@ -632,7 +592,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "874157e77270b1e676a74edc",
@@ -652,7 +612,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "d9d89bc8022abfd696f7cccc",
@@ -672,7 +632,27 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
+    },
+    {
+      "id": "c2d5207aa554e8e370eb0f39",
+      "title": "MotoGP — ARGENTINA",
+      "startDate": "2027-04-09",
+      "endDate": "2027-04-11",
+      "venue": "ARGENTINA",
+      "city": "",
+      "province": "",
+      "country": "ARGENTINA",
+      "organizer": "MotoGP",
+      "category": "bikes",
+      "scope": "international",
+      "series": "motogp",
+      "status": "scheduled",
+      "url": "https://www.motogp.com/en/calendar",
+      "sourceId": "motogp",
+      "sourceName": "MotoGP",
+      "sourceUrl": "https://www.motogp.com/en/calendar",
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "7cb99364b78fab71d5eff484",
@@ -692,7 +672,27 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
+    },
+    {
+      "id": "134c1fa3204f8b58d0cd13f6",
+      "title": "MotoGP — UNITED STATES",
+      "startDate": "2027-04-23",
+      "endDate": "2027-04-25",
+      "venue": "UNITED STATES",
+      "city": "",
+      "province": "",
+      "country": "UNITED STATES",
+      "organizer": "MotoGP",
+      "category": "bikes",
+      "scope": "international",
+      "series": "motogp",
+      "status": "scheduled",
+      "url": "https://www.motogp.com/en/calendar",
+      "sourceId": "motogp",
+      "sourceName": "MotoGP",
+      "sourceUrl": "https://www.motogp.com/en/calendar",
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "f7406802459b35b6ea4bb826",
@@ -712,7 +712,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "fa5124237da60f107fc154a2",
@@ -732,7 +732,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "137f499a84dd8748b26798bd",
@@ -752,7 +752,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "74196d0bb3f8006aeaee74f2",
@@ -772,7 +772,27 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
+    },
+    {
+      "id": "4cccd5ab408b17605be2ffd7",
+      "title": "MotoGP — CATALONIA",
+      "startDate": "2027-06-11",
+      "endDate": "2027-06-13",
+      "venue": "CATALONIA",
+      "city": "",
+      "province": "",
+      "country": "CATALONIA",
+      "organizer": "MotoGP",
+      "category": "bikes",
+      "scope": "international",
+      "series": "motogp",
+      "status": "scheduled",
+      "url": "https://www.motogp.com/en/calendar",
+      "sourceId": "motogp",
+      "sourceName": "MotoGP",
+      "sourceUrl": "https://www.motogp.com/en/calendar",
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "418f2c27cad5fc533433a7ed",
@@ -792,7 +812,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "bf3c306b2ff7990f1e85706b",
@@ -812,7 +832,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "85057477a28d86ca618ce433",
@@ -832,7 +852,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "0544f4f091183a0ff2bdc733",
@@ -852,7 +872,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "94947138371c63e02b0a3f55",
@@ -872,7 +892,27 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
+    },
+    {
+      "id": "cf84604143022dde99faafd0",
+      "title": "MotoGP — GREAT BRITAIN",
+      "startDate": "2027-08-13",
+      "endDate": "2027-08-15",
+      "venue": "GREAT BRITAIN",
+      "city": "",
+      "province": "",
+      "country": "GREAT BRITAIN",
+      "organizer": "MotoGP",
+      "category": "bikes",
+      "scope": "international",
+      "series": "motogp",
+      "status": "scheduled",
+      "url": "https://www.motogp.com/en/calendar",
+      "sourceId": "motogp",
+      "sourceName": "MotoGP",
+      "sourceUrl": "https://www.motogp.com/en/calendar",
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "a884d605dcf046414da7639f",
@@ -892,7 +932,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "0c25dbf8857ca6a7c6cc620a",
@@ -912,7 +952,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "f7280c4d5ac4432647a22066",
@@ -932,7 +972,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "a62209f93e2e69188f2c3466",
@@ -952,7 +992,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "57a15e83812f44791d1f0fdb",
@@ -972,7 +1012,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "d24eb59b516979b7c9931713",
@@ -992,7 +1032,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-11-28T12:55:31.022Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "b1b7aac18380dd5fe9c27f28",
@@ -1012,7 +1052,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     },
     {
       "id": "e1c4dca5b975e6e043f836a3",
@@ -1032,7 +1072,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-11-29T13:16:37.499Z"
+      "verifiedAt": "2026-11-30T15:16:30.192Z"
     }
   ]
 }
