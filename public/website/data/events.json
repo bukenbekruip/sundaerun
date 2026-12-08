@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "refreshedAt": "2026-12-07T15:06:32.202Z",
+  "refreshedAt": "2026-12-08T15:26:23.697Z",
   "coverage": {
     "internationalSeries": [
       "f1",
@@ -21,8 +21,8 @@
       "url": "https://www.formula1.com/en/racing/2026",
       "scope": "international",
       "series": "f1",
-      "checkedAt": "2026-12-07T15:06:32.202Z",
-      "lastSuccessAt": "2026-12-07T15:06:32.202Z",
+      "checkedAt": "2026-12-08T15:26:23.697Z",
+      "lastSuccessAt": "2026-12-08T15:26:23.697Z",
       "status": "ok",
       "parsed": 23
     },
@@ -32,8 +32,8 @@
       "url": "https://www.motogp.com/en/calendar",
       "scope": "international",
       "series": "motogp",
-      "checkedAt": "2026-12-07T15:06:32.202Z",
-      "lastSuccessAt": "2026-12-07T15:06:32.202Z",
+      "checkedAt": "2026-12-08T15:26:23.697Z",
+      "lastSuccessAt": "2026-12-08T15:26:23.697Z",
       "status": "ok",
       "parsed": 12
     },
@@ -43,10 +43,10 @@
       "url": "https://www.wrc.com/en/calendar",
       "scope": "international",
       "series": "wrc",
-      "checkedAt": "2026-12-07T15:06:32.202Z",
-      "lastSuccessAt": "2026-12-07T15:06:32.202Z",
+      "checkedAt": "2026-12-08T15:26:23.697Z",
+      "lastSuccessAt": "2026-12-08T15:26:23.697Z",
       "status": "ok",
-      "parsed": 15
+      "parsed": 13
     },
     {
       "id": "wec",
@@ -54,8 +54,8 @@
       "url": "https://www.fiawec.com/",
       "scope": "international",
       "series": "wec",
-      "checkedAt": "2026-12-07T15:06:32.202Z",
-      "lastSuccessAt": "2026-12-07T15:06:32.202Z",
+      "checkedAt": "2026-12-08T15:26:23.697Z",
+      "lastSuccessAt": "2026-12-08T15:26:23.697Z",
       "status": "ok",
       "parsed": 9
     },
@@ -65,8 +65,8 @@
       "url": "https://www.motorsport.co.za/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-12-07T15:06:32.202Z",
-      "lastSuccessAt": "2026-12-07T15:06:32.202Z",
+      "checkedAt": "2026-12-08T15:26:23.697Z",
+      "lastSuccessAt": "2026-12-08T15:26:23.697Z",
       "status": "ok",
       "parsed": 19
     },
@@ -76,8 +76,8 @@
       "url": "https://www.zwartkops.co.za/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-12-07T15:06:32.202Z",
-      "lastSuccessAt": "2026-12-07T15:06:32.202Z",
+      "checkedAt": "2026-12-08T15:26:23.697Z",
+      "lastSuccessAt": "2026-12-08T15:26:23.697Z",
       "status": "ok",
       "parsed": 4
     },
@@ -87,8 +87,8 @@
       "url": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-12-07T15:06:32.202Z",
-      "lastSuccessAt": "2026-12-07T15:06:32.202Z",
+      "checkedAt": "2026-12-08T15:26:23.697Z",
+      "lastSuccessAt": "2026-12-08T15:26:23.697Z",
       "status": "ok",
       "parsed": 6
     }
@@ -112,7 +112,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "4ca0f83c60bfc24bb307737c",
@@ -132,7 +132,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "4e078a940d1690ad27cedcc1",
@@ -152,7 +152,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "d90aae3e4dec2a038df6baeb",
@@ -172,7 +172,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "6bad2c8e36d592e363543945",
@@ -192,7 +192,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "647a847ad8af765907823e20",
@@ -212,7 +212,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "527245f3fee506253437fb95",
@@ -232,7 +232,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "baafeeaecaa9ea825708f865",
@@ -252,7 +252,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "e4f754fa8939245354f1fbc0",
@@ -272,7 +272,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "465bef77224c07fdfdea49c9",
@@ -292,27 +292,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "ca4ccc56a5b85c15be1a7f88",
-      "title": "WRC Rallye Monte-Carlo 2027",
-      "startDate": "2027-01-21",
-      "endDate": "2027-01-24",
-      "venue": "Monaco",
-      "city": "",
-      "province": "",
-      "country": "Monaco",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-rallye-monte-carlo-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "11b99254dc1dc85a8c7f1022",
@@ -332,7 +312,7 @@
       "sourceId": "zwartkops",
       "sourceName": "Zwartkops Raceway",
       "sourceUrl": "https://www.zwartkops.co.za/events/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "3cb18286b3913e1b859156e7",
@@ -352,27 +332,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "757246969c4f277153e31500",
-      "title": "WRC Rally Sweden 2027",
-      "startDate": "2027-02-18",
-      "endDate": "2027-02-21",
-      "venue": "Sweden",
-      "city": "",
-      "province": "",
-      "country": "Sweden",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-rally-sweden-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "62e5c97be0fec065e80df66b",
@@ -392,27 +352,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "bc4ede99221f794f84faca74",
-      "title": "WRC Safari Rally Kenya 2027",
-      "startDate": "2027-03-18",
-      "endDate": "2027-03-21",
-      "venue": "Kenya",
-      "city": "",
-      "province": "",
-      "country": "Kenya",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-safari-rally-kenya-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "6d73d893b828a3f321c5a920",
@@ -432,7 +372,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "f083f4defc18f45ca777365c",
@@ -452,27 +392,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "874157e77270b1e676a74edc",
-      "title": "WRC Croatia Rally 2027",
-      "startDate": "2027-04-08",
-      "endDate": "2027-04-11",
-      "venue": "Croatia",
-      "city": "",
-      "province": "",
-      "country": "Croatia",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-croatia-rally-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "d9d89bc8022abfd696f7cccc",
@@ -492,7 +412,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "c2d5207aa554e8e370eb0f39",
@@ -512,7 +432,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "7cb99364b78fab71d5eff484",
@@ -532,7 +452,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "134c1fa3204f8b58d0cd13f6",
@@ -552,27 +472,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "f7406802459b35b6ea4bb826",
-      "title": "WRC Rally Islas Canarias 2027",
-      "startDate": "2027-05-06",
-      "endDate": "2027-05-09",
-      "venue": "Spain",
-      "city": "",
-      "province": "",
-      "country": "Spain",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-rally-islas-canarias-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "fa5124237da60f107fc154a2",
@@ -592,27 +492,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "137f499a84dd8748b26798bd",
-      "title": "WRC FORUM8 Rally Japan 2027",
-      "startDate": "2027-06-03",
-      "endDate": "2027-06-06",
-      "venue": "Japan",
-      "city": "",
-      "province": "",
-      "country": "Japan",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-forum8-rally-japan-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "74196d0bb3f8006aeaee74f2",
@@ -632,7 +512,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "4cccd5ab408b17605be2ffd7",
@@ -652,27 +532,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "418f2c27cad5fc533433a7ed",
-      "title": "WRC EKO Acropolis Rally Greece 2027",
-      "startDate": "2027-06-24",
-      "endDate": "2027-06-27",
-      "venue": "Greece",
-      "city": "",
-      "province": "",
-      "country": "Greece",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-eko-acropolis-rally-greece-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "c64be7ca9a5975438e5a3878",
@@ -692,27 +552,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "bf3c306b2ff7990f1e85706b",
-      "title": "WRC Rally d'Italia 2027",
-      "startDate": "2027-07-08",
-      "endDate": "2027-07-11",
-      "venue": "Italy",
-      "city": "",
-      "province": "",
-      "country": "Italy",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-rally-italia-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "10947cf932c93ba68c0d92cc",
@@ -732,7 +572,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "85057477a28d86ca618ce433",
@@ -752,7 +592,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "779b173dd65e668e9a07daa2",
@@ -772,47 +612,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "0544f4f091183a0ff2bdc733",
-      "title": "WRC Delfi Rally Estonia 2027",
-      "startDate": "2027-07-22",
-      "endDate": "2027-07-25",
-      "venue": "Estonia",
-      "city": "",
-      "province": "",
-      "country": "Estonia",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-delfi-rally-estonia-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "94947138371c63e02b0a3f55",
-      "title": "WRC Secto Rally Finland 2027",
-      "startDate": "2027-07-29",
-      "endDate": "2027-08-01",
-      "venue": "Finland",
-      "city": "",
-      "province": "",
-      "country": "Finland",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-secto-rally-finland-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "cf84604143022dde99faafd0",
@@ -832,27 +632,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "a884d605dcf046414da7639f",
-      "title": "WRC Hankook Rally US 2027",
-      "startDate": "2027-08-26",
-      "endDate": "2027-08-29",
-      "venue": "United States",
-      "city": "",
-      "province": "",
-      "country": "United States",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-hankook-rally-us-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "40e5139131af9c270ca39610",
@@ -872,7 +652,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "0c25dbf8857ca6a7c6cc620a",
@@ -892,7 +672,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "e1334c55bb7c2e5e84d3dc90",
@@ -912,7 +692,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "0c69e7b42c55e858f605aa01",
@@ -932,7 +712,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "f7280c4d5ac4432647a22066",
@@ -952,47 +732,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "a62209f93e2e69188f2c3466",
-      "title": "WRC Rally Scotland 2027",
-      "startDate": "2027-09-30",
-      "endDate": "2027-10-03",
-      "venue": "United Kingdom",
-      "city": "",
-      "province": "",
-      "country": "United Kingdom",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-rally-scotland-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "57a15e83812f44791d1f0fdb",
-      "title": "WRC Rally del Paraguay 2027",
-      "startDate": "2027-10-21",
-      "endDate": "2027-10-24",
-      "venue": "Paraguay",
-      "city": "",
-      "province": "",
-      "country": "Paraguay",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-rally-del-paraguay-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     },
     {
       "id": "d24eb59b516979b7c9931713",
@@ -1012,47 +752,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "b1b7aac18380dd5fe9c27f28",
-      "title": "WRC Rally Chile Biobío 2027",
-      "startDate": "2027-11-04",
-      "endDate": "2027-11-07",
-      "venue": "Chile",
-      "city": "",
-      "province": "",
-      "country": "Chile",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-rally-chile-bio-bio-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
-    },
-    {
-      "id": "e1c4dca5b975e6e043f836a3",
-      "title": "WRC Rally Saudi Arabia 2027",
-      "startDate": "2027-11-24",
-      "endDate": "2027-11-27",
-      "venue": "Saudi Arabia",
-      "city": "",
-      "province": "",
-      "country": "Saudi Arabia",
-      "organizer": "World Rally Championship",
-      "category": "rally",
-      "scope": "international",
-      "series": "wrc",
-      "status": "scheduled",
-      "url": "https://www.wrc.com/en/events/wrc-rally-saudi-arabia-2027",
-      "sourceId": "wrc",
-      "sourceName": "World Rally Championship",
-      "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-07T15:06:32.202Z"
+      "verifiedAt": "2026-12-08T15:26:23.697Z"
     }
   ]
 }
