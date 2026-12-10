@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "refreshedAt": "2026-12-09T17:51:28.651Z",
+  "refreshedAt": "2026-12-10T19:33:54.303Z",
   "coverage": {
     "internationalSeries": [
       "f1",
@@ -21,8 +21,8 @@
       "url": "https://www.formula1.com/en/racing/2026",
       "scope": "international",
       "series": "f1",
-      "checkedAt": "2026-12-09T17:51:28.651Z",
-      "lastSuccessAt": "2026-12-09T17:51:28.651Z",
+      "checkedAt": "2026-12-10T19:33:54.303Z",
+      "lastSuccessAt": "2026-12-10T19:33:54.303Z",
       "status": "ok",
       "parsed": 23
     },
@@ -32,8 +32,8 @@
       "url": "https://www.motogp.com/en/calendar",
       "scope": "international",
       "series": "motogp",
-      "checkedAt": "2026-12-09T17:51:28.651Z",
-      "lastSuccessAt": "2026-12-09T17:51:28.651Z",
+      "checkedAt": "2026-12-10T19:33:54.303Z",
+      "lastSuccessAt": "2026-12-10T19:33:54.303Z",
       "status": "ok",
       "parsed": 12
     },
@@ -43,10 +43,10 @@
       "url": "https://www.wrc.com/en/calendar",
       "scope": "international",
       "series": "wrc",
-      "checkedAt": "2026-12-09T17:51:28.651Z",
+      "checkedAt": "2026-12-10T19:33:54.303Z",
       "lastSuccessAt": "2026-12-09T17:51:28.651Z",
-      "status": "ok",
-      "parsed": 15
+      "status": "unavailable",
+      "parsed": 0
     },
     {
       "id": "wec",
@@ -54,8 +54,8 @@
       "url": "https://www.fiawec.com/",
       "scope": "international",
       "series": "wec",
-      "checkedAt": "2026-12-09T17:51:28.651Z",
-      "lastSuccessAt": "2026-12-09T17:51:28.651Z",
+      "checkedAt": "2026-12-10T19:33:54.303Z",
+      "lastSuccessAt": "2026-12-10T19:33:54.303Z",
       "status": "ok",
       "parsed": 9
     },
@@ -65,8 +65,8 @@
       "url": "https://www.motorsport.co.za/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-12-09T17:51:28.651Z",
-      "lastSuccessAt": "2026-12-09T17:51:28.651Z",
+      "checkedAt": "2026-12-10T19:33:54.303Z",
+      "lastSuccessAt": "2026-12-10T19:33:54.303Z",
       "status": "ok",
       "parsed": 19
     },
@@ -76,8 +76,8 @@
       "url": "https://www.zwartkops.co.za/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-12-09T17:51:28.651Z",
-      "lastSuccessAt": "2026-12-09T17:51:28.651Z",
+      "checkedAt": "2026-12-10T19:33:54.303Z",
+      "lastSuccessAt": "2026-12-10T19:33:54.303Z",
       "status": "ok",
       "parsed": 4
     },
@@ -87,10 +87,10 @@
       "url": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-12-09T17:51:28.651Z",
-      "lastSuccessAt": "2026-12-08T15:26:23.697Z",
-      "status": "unavailable",
-      "parsed": 0
+      "checkedAt": "2026-12-10T19:33:54.303Z",
+      "lastSuccessAt": "2026-12-10T19:33:54.303Z",
+      "status": "ok",
+      "parsed": 6
     }
   ],
   "events": [
@@ -112,7 +112,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "4ca0f83c60bfc24bb307737c",
@@ -132,7 +132,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "4e078a940d1690ad27cedcc1",
@@ -152,7 +152,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "d90aae3e4dec2a038df6baeb",
@@ -172,7 +172,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "6bad2c8e36d592e363543945",
@@ -192,7 +192,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-08T15:26:23.697Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "647a847ad8af765907823e20",
@@ -212,7 +212,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "527245f3fee506253437fb95",
@@ -232,7 +232,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "baafeeaecaa9ea825708f865",
@@ -252,7 +252,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "e4f754fa8939245354f1fbc0",
@@ -272,7 +272,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-08T15:26:23.697Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "465bef77224c07fdfdea49c9",
@@ -292,7 +292,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-08T15:26:23.697Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "ca4ccc56a5b85c15be1a7f88",
@@ -332,7 +332,7 @@
       "sourceId": "zwartkops",
       "sourceName": "Zwartkops Raceway",
       "sourceUrl": "https://www.zwartkops.co.za/events/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "3cb18286b3913e1b859156e7",
@@ -352,7 +352,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-08T15:26:23.697Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "757246969c4f277153e31500",
@@ -392,7 +392,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "bc4ede99221f794f84faca74",
@@ -432,7 +432,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "f083f4defc18f45ca777365c",
@@ -452,7 +452,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "874157e77270b1e676a74edc",
@@ -492,7 +492,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "c2d5207aa554e8e370eb0f39",
@@ -512,7 +512,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "7cb99364b78fab71d5eff484",
@@ -532,7 +532,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "134c1fa3204f8b58d0cd13f6",
@@ -552,7 +552,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "f7406802459b35b6ea4bb826",
@@ -592,7 +592,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "137f499a84dd8748b26798bd",
@@ -632,7 +632,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "4cccd5ab408b17605be2ffd7",
@@ -652,7 +652,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "418f2c27cad5fc533433a7ed",
@@ -692,7 +692,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "bf3c306b2ff7990f1e85706b",
@@ -732,7 +732,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "85057477a28d86ca618ce433",
@@ -752,7 +752,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "779b173dd65e668e9a07daa2",
@@ -772,7 +772,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "0544f4f091183a0ff2bdc733",
@@ -832,7 +832,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "a884d605dcf046414da7639f",
@@ -872,7 +872,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "0c25dbf8857ca6a7c6cc620a",
@@ -892,7 +892,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "e1334c55bb7c2e5e84d3dc90",
@@ -912,7 +912,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "0c69e7b42c55e858f605aa01",
@@ -932,7 +932,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "f7280c4d5ac4432647a22066",
@@ -952,7 +952,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "a62209f93e2e69188f2c3466",
@@ -1012,7 +1012,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-09T17:51:28.651Z"
+      "verifiedAt": "2026-12-10T19:33:54.303Z"
     },
     {
       "id": "b1b7aac18380dd5fe9c27f28",
