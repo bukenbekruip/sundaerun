@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "refreshedAt": "2026-12-16T15:19:34.521Z",
+  "refreshedAt": "2026-12-17T10:55:27.006Z",
   "coverage": {
     "internationalSeries": [
       "f1",
@@ -21,8 +21,8 @@
       "url": "https://www.formula1.com/en/racing/2026",
       "scope": "international",
       "series": "f1",
-      "checkedAt": "2026-12-16T15:19:34.521Z",
-      "lastSuccessAt": "2026-12-16T15:19:34.521Z",
+      "checkedAt": "2026-12-17T10:55:27.006Z",
+      "lastSuccessAt": "2026-12-17T10:55:27.006Z",
       "status": "ok",
       "parsed": 23
     },
@@ -32,10 +32,10 @@
       "url": "https://www.motogp.com/en/calendar",
       "scope": "international",
       "series": "motogp",
-      "checkedAt": "2026-12-16T15:19:34.521Z",
+      "checkedAt": "2026-12-17T10:55:27.006Z",
       "lastSuccessAt": "2026-12-16T15:19:34.521Z",
-      "status": "ok",
-      "parsed": 14
+      "status": "unavailable",
+      "parsed": 0
     },
     {
       "id": "wrc",
@@ -43,10 +43,10 @@
       "url": "https://www.wrc.com/en/calendar",
       "scope": "international",
       "series": "wrc",
-      "checkedAt": "2026-12-16T15:19:34.521Z",
-      "lastSuccessAt": "2026-12-16T15:19:34.521Z",
+      "checkedAt": "2026-12-17T10:55:27.006Z",
+      "lastSuccessAt": "2026-12-17T10:55:27.006Z",
       "status": "ok",
-      "parsed": 28
+      "parsed": 15
     },
     {
       "id": "wec",
@@ -54,8 +54,8 @@
       "url": "https://www.fiawec.com/",
       "scope": "international",
       "series": "wec",
-      "checkedAt": "2026-12-16T15:19:34.521Z",
-      "lastSuccessAt": "2026-12-16T15:19:34.521Z",
+      "checkedAt": "2026-12-17T10:55:27.006Z",
+      "lastSuccessAt": "2026-12-17T10:55:27.006Z",
       "status": "ok",
       "parsed": 9
     },
@@ -65,8 +65,8 @@
       "url": "https://www.motorsport.co.za/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-12-16T15:19:34.521Z",
-      "lastSuccessAt": "2026-12-16T15:19:34.521Z",
+      "checkedAt": "2026-12-17T10:55:27.006Z",
+      "lastSuccessAt": "2026-12-17T10:55:27.006Z",
       "status": "ok",
       "parsed": 7
     },
@@ -76,8 +76,8 @@
       "url": "https://www.zwartkops.co.za/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-12-16T15:19:34.521Z",
-      "lastSuccessAt": "2026-12-16T15:19:34.521Z",
+      "checkedAt": "2026-12-17T10:55:27.006Z",
+      "lastSuccessAt": "2026-12-17T10:55:27.006Z",
       "status": "ok",
       "parsed": 4
     },
@@ -87,8 +87,8 @@
       "url": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2026-12-16T15:19:34.521Z",
-      "lastSuccessAt": "2026-12-16T15:19:34.521Z",
+      "checkedAt": "2026-12-17T10:55:27.006Z",
+      "lastSuccessAt": "2026-12-17T10:55:27.006Z",
       "status": "ok",
       "parsed": 6
     }
@@ -112,7 +112,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "527245f3fee506253437fb95",
@@ -132,7 +132,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "baafeeaecaa9ea825708f865",
@@ -152,7 +152,7 @@
       "sourceId": "msa",
       "sourceName": "Motorsport South Africa",
       "sourceUrl": "https://www.motorsport.co.za/events/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "e4f754fa8939245354f1fbc0",
@@ -172,7 +172,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "465bef77224c07fdfdea49c9",
@@ -192,7 +192,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "ca4ccc56a5b85c15be1a7f88",
@@ -212,7 +212,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "11b99254dc1dc85a8c7f1022",
@@ -232,7 +232,7 @@
       "sourceId": "zwartkops",
       "sourceName": "Zwartkops Raceway",
       "sourceUrl": "https://www.zwartkops.co.za/events/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "3cb18286b3913e1b859156e7",
@@ -252,7 +252,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "757246969c4f277153e31500",
@@ -272,7 +272,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "62e5c97be0fec065e80df66b",
@@ -312,7 +312,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "6d73d893b828a3f321c5a920",
@@ -332,7 +332,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "f083f4defc18f45ca777365c",
@@ -372,7 +372,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "d9d89bc8022abfd696f7cccc",
@@ -392,7 +392,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "c2d5207aa554e8e370eb0f39",
@@ -432,7 +432,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "134c1fa3204f8b58d0cd13f6",
@@ -472,7 +472,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "160cfa3534b64dd242eb8b25",
@@ -512,7 +512,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "137f499a84dd8748b26798bd",
@@ -532,7 +532,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "74196d0bb3f8006aeaee74f2",
@@ -552,7 +552,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "4cccd5ab408b17605be2ffd7",
@@ -592,7 +592,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "c64be7ca9a5975438e5a3878",
@@ -632,7 +632,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "10947cf932c93ba68c0d92cc",
@@ -672,7 +672,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "779b173dd65e668e9a07daa2",
@@ -712,7 +712,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "94947138371c63e02b0a3f55",
@@ -732,7 +732,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "cf84604143022dde99faafd0",
@@ -772,7 +772,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "40e5139131af9c270ca39610",
@@ -812,7 +812,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "e1334c55bb7c2e5e84d3dc90",
@@ -872,7 +872,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "a62209f93e2e69188f2c3466",
@@ -892,7 +892,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "1f106dd32edf45f882cf7b1d",
@@ -932,7 +932,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "d24eb59b516979b7c9931713",
@@ -952,7 +952,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "b1b7aac18380dd5fe9c27f28",
@@ -972,7 +972,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     },
     {
       "id": "e1c4dca5b975e6e043f836a3",
@@ -992,7 +992,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2026-12-16T15:19:34.521Z"
+      "verifiedAt": "2026-12-17T10:55:27.006Z"
     }
   ]
 }
