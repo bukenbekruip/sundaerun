@@ -170,8 +170,9 @@
   object-fit: cover;
 }
 .jr-detail img {
-  aspect-ratio: 1.45;
-  object-fit: cover;
+  max-block-size: 22rem;
+  object-fit: contain;
+  background: var(--jr-tint);
 }
 .jr-hero figcaption,
 .jr-detail figcaption {
@@ -180,6 +181,23 @@
   color: #544f42;
   margin: 0.46rem 0 0;
   line-height: 1.5;
+}
+.jr-detail figcaption span:first-child {
+  display: block;
+  font-size: 0.83rem;
+  letter-spacing: 0;
+  color: var(--jr-ink);
+}
+.jr-image-credit,
+.jr-image-related {
+  display: block;
+  margin-top: 0.3rem;
+  letter-spacing: 0;
+}
+.jr-detail figcaption a {
+  color: var(--jr-green);
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
 }
 .jr-hero {
   border-bottom: 1px solid var(--jr-line);
@@ -333,9 +351,6 @@
   }
   .jr-layout {
     grid-template-columns: 1fr;
-  }
-  .jr-detail img {
-    aspect-ratio: 1.85;
   }
 }
 @media (max-width: 520px) {

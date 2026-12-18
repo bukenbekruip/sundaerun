@@ -41,6 +41,34 @@ test("every feature presents four sections, all images and sources in one docume
     assert.equal($("main h1").text(), story.title);
     assert.equal($(".jr-section").length, 4);
     assert.equal($(".jr-hero img, .jr-detail img").length, 2);
+    assert.equal(
+      $(".jr-hero img").attr("src"),
+      `assets/journal/${story.slug}.webp`,
+    );
+    const detail = $("#section-2 .jr-detail");
+    const detailSrc = detail.find("img").attr("src");
+    assert.equal(detailSrc, `assets/journal/${story.slug}-detail.webp`);
+    assert.ok((await stat(`public/website/${detailSrc}`)).size > 1000);
+    assert.equal(detail.find("img").attr("alt"), story.detail.alt);
+    assert.equal(
+      detail.find(".jr-image-credit a").eq(0).attr("href"),
+      new URL(story.detail.source).href,
+    );
+    assert.equal(
+      detail.find(".jr-image-credit a").eq(1).attr("href"),
+      new URL(story.detail.licenseUrl).href,
+    );
+    assert.ok(detail.find("figcaption").text().includes(story.detail.caption));
+    if (story.detail.related)
+      assert.equal(
+        detail.find(".jr-image-related").attr("href"),
+        new URL(story.detail.related.url).href,
+      );
+    assert.match(
+      $(".jr-hero figcaption").text(),
+      /^Illustration(?:: | inspired by )/,
+    );
+    assert.doesNotMatch($("main figcaption").text(), /AI.generated/i);
     assert.equal($(".jr-diagram").length, 0);
     assert.equal($("#section-3 .jr-callout").length, 1);
     assert.equal($("#section-3 .jr-callout h3").text(), story.callout.title);

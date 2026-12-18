@@ -64,8 +64,17 @@ const callout = ({ kicker, title, text }) =>
     <h3 id="jr-callout-heading">${esc(title)}</h3>
     <p class="jr-callout-copy">${esc(text)}</p>
   </aside>`;
-const note = (story) =>
-  esc(story.imageCaption || "Generated editorial illustration");
+const detailFigure = (story) => {
+  const detail = story.detail;
+  return `<figure class="jr-detail">
+    <img src="assets/journal/${story.slug}-detail.webp" alt="${esc(detail.alt)}" width="${detail.width}" height="${detail.height}" loading="lazy" decoding="async" />
+    <figcaption>
+      <span>${esc(detail.caption)}</span>
+      <span class="jr-image-credit">Photo: <a href="${sourceURL(detail.source)}">${esc(detail.credit)}</a> · <a href="${sourceURL(detail.licenseUrl)}">${esc(detail.license)}</a>${detail.changes ? ` · ${esc(detail.changes)}` : ""}</span>
+      ${detail.related ? `<a class="jr-image-related" href="${sourceURL(detail.related.url)}">${esc(detail.related.label)}</a>` : ""}
+    </figcaption>
+  </figure>`;
+};
 const facts = (story) =>
   `<aside class="jr-facts" aria-label="In the details"><h2>In the details</h2><dl>${story.facts.map((f) => `<div><dt>${esc(f.label)}</dt><dd>${esc(f.value)}</dd></div>`).join("")}</dl></aside>`;
 const sources = (story) =>
@@ -100,7 +109,7 @@ function renderSection(story, section, i) {
   const n = i + 1;
   const sidebar =
     n === 2
-      ? `<div class="jr-companion"><figure class="jr-detail">${hero(story, "", true)}<figcaption>Detail · ${note(story)}</figcaption></figure>${facts(story)}</div>`
+      ? `<div class="jr-companion">${detailFigure(story)}${facts(story)}</div>`
       : n === 3
         ? callout(story.callout)
         : n === story.pages.length
@@ -138,7 +147,7 @@ export function renderJournalPage(key) {
           <h1>${esc(story.title)}</h1>
           <p class="jr-deck">${esc(story.deck)}</p>
         </header>
-        <figure class="jr-hero">${hero(story)}<figcaption>${note(story)}</figcaption></figure>
+        <figure class="jr-hero">${hero(story)}<figcaption>${esc(story.imageCaption)}</figcaption></figure>
         ${story.pages.map((section, i) => renderSection(story, section, i)).join("")}
         <div class="jr-folio"><span>SUNDAE RUN / CULTURE</span><a href="culture.html#journal"><span aria-hidden="true">←</span> Back to Issue 01</a></div>
       </article>`;

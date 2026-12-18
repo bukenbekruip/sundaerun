@@ -5,7 +5,7 @@
     "deck": "What an unassuming Japanese roadster got right about the simple pleasure of driving.",
     "category": "History",
     "heroAlt": "Illustration of a stock red first-generation Mazda MX-5 on a quiet Cape Peninsula road",
-    "imageCaption": "AI-generated editorial illustration",
+    "imageCaption": "Illustration: first-generation Mazda MX-5.",
     "pages": [
       {
         "title": "A roof you put down by hand",
@@ -79,6 +79,17 @@
       "kicker": "Design note",
       "title": "Spend the weight where it matters",
       "text": "An aluminium bonnet saved weight over the nose. A rigid drivetrain frame made gear changes feel more direct."
+    },
+    "detail": {
+      "alt": "The 1.6-litre engine sitting lengthwise in a first-generation Eunos Roadster",
+      "caption": "Under the bonnet of a 1992 Eunos Roadster, the Japanese-market MX-5. Its 1.6-litre engine sits lengthwise to drive the rear wheels.",
+      "credit": "TTTNIS",
+      "source": "https://commons.wikimedia.org/wiki/File:1992_Eunos_Roadster_V_Special_engine.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Resized and converted to WebP",
+      "width": 1120,
+      "height": 747
     }
   },
   {
@@ -87,7 +98,7 @@
     "deck": "A race rule, a Mustang engine and the engineering that made them fit inside a family hatchback.",
     "category": "South African history",
     "heroAlt": "Period-inspired illustration of a white Ford Sierra XR8 with blue stripes",
-    "imageCaption": "AI-generated editorial illustration",
+    "imageCaption": "Illustration: Ford Sierra XR8.",
     "pages": [
       {
         "title": "The rule that made the car",
@@ -153,6 +164,17 @@
       "kicker": "Engineering note",
       "title": "The clue is behind the wheel",
       "text": "Ford machined the Ronal alloys to clear the brake calipers."
+    },
+    "detail": {
+      "alt": "White Ford Sierra XR8 with its bonnet raised at a car show",
+      "caption": "The V8 squeezed into the engine bay of a 1984 Sierra XR8.",
+      "credit": "NZ Car Freak",
+      "source": "https://commons.wikimedia.org/wiki/File:1984_Ford_Sierra_XR8.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized and converted to WebP",
+      "width": 1120,
+      "height": 840
     }
   },
   {
@@ -161,7 +183,7 @@
     "deck": "The view gets the photographs. The road itself tells a longer story.",
     "category": "Cape roads",
     "heroAlt": "Illustration of an Atlantic cliff road inspired by Chapman’s Peak Drive",
-    "imageCaption": "AI-generated editorial illustration",
+    "imageCaption": "Illustration inspired by Chapman’s Peak Drive.",
     "pages": [
       {
         "title": "A road cut into the mountain",
@@ -231,6 +253,17 @@
       "kicker": "Road engineering",
       "title": "A roof, open to the sea",
       "text": "The concrete shelter protects the road from above without closing off the ocean side."
+    },
+    "detail": {
+      "alt": "Chapman’s Peak Drive and its covered section running along a cliff above the ocean",
+      "caption": "The road and its concrete shelter follow the cliff above the Atlantic.",
+      "credit": "Martinvl",
+      "source": "https://commons.wikimedia.org/wiki/File:ChapmansPeakDrive.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized and converted to WebP",
+      "width": 1120,
+      "height": 747
     }
   },
   {
@@ -239,7 +272,7 @@
     "deck": "Lexus removes the mechanical link between your hands and the front wheels. What comes back matters just as much as what goes out.",
     "category": "Technology",
     "heroAlt": "Conceptual illustration of a steering yoke signalling to a front axle",
-    "imageCaption": "AI-generated editorial illustration",
+    "imageCaption": "Illustration: a steer-by-wire system.",
     "pages": [
       {
         "title": "Where the column used to be",
@@ -301,6 +334,17 @@
       "kicker": "How it works",
       "title": "Steering is a two-way signal",
       "text": "One actuator turns the front wheels. Another sends selected road feedback back to the driver’s hands."
+    },
+    "detail": {
+      "alt": "The actual open-top steering yoke and dashboard of a Lexus RZ 550e",
+      "caption": "The RZ 550e’s steer-by-wire yoke at Auto Zürich. You don’t have to feed a full-size wheel through your hands to reach full lock.",
+      "credit": "Alexander Migl",
+      "source": "https://commons.wikimedia.org/wiki/File:Lexus_RZ_550e_%28XEBM25%29_Auto_Zuerich_2025_DSC_3570.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "changes": "Resized and converted to WebP",
+      "width": 1120,
+      "height": 749
     }
   },
   {
@@ -309,7 +353,7 @@
     "deck": "Porsche uses electricity to get the turbo spinning, then lets the spinning turbo make electricity of its own.",
     "category": "Technology",
     "heroAlt": "Conceptual cutaway illustration of a turbocharger with a motor on its shaft",
-    "imageCaption": "AI-generated editorial illustration",
+    "imageCaption": "Illustration: an electric turbocharger.",
     "pages": [
       {
         "title": "Waiting for boost",
@@ -371,6 +415,21 @@
       "kicker": "How it works",
       "title": "One shaft, two jobs",
       "text": "The motor spins the turbo up sooner. As a generator, it takes energy off the same shaft to control boost."
+    },
+    "detail": {
+      "alt": "Cutaway of a conventional turbocharger with its round wastegate actuator at upper left",
+      "caption": "A conventional turbo cutaway, with its round wastegate actuator at left. Porsche’s eTurbo does away with this valve and uses its motor as a generator to control boost.",
+      "credit": "Michael Hicks",
+      "source": "https://commons.wikimedia.org/wiki/File:Wastegate-Lader.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "changes": "Resized and converted to WebP",
+      "width": 1120,
+      "height": 1018,
+      "related": {
+        "label": "See the eTurbo in Porsche’s press photos",
+        "url": "https://newsroom.porsche.com/en_AU/2025/products/product-highlights-new-porsche-911-t-hybrid-for-significantly-enhanced-performance-38968.html#:~:text=The%20Porsche%20eTurbo%20(electric%20turbocharger)%20fitted%20to%20the%20new%20911%20GTS"
+      }
     }
   }
 ]
