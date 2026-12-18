@@ -42,7 +42,10 @@ test("shared static components retain page-specific active links, Play CTA and c
     assert.ok(!html.includes("{{") && !html.includes("<!-- component:"));
     assert.match(html, /Skip to main content/);
     const active = [...html.matchAll(/aria-current="page"/g)];
-    assert.equal(active.length, ["privacy", "play"].includes(page) ? 0 : 1);
+    assert.equal(
+      active.length,
+      ["privacy", "play"].includes(page) || page.startsWith("journal-") ? 0 : 1,
+    );
     if (active.length)
       assert.match(
         html,

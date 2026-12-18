@@ -2,6 +2,11 @@ import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { transform } from "lightningcss";
+import {
+  journalPages,
+  renderJournalIssue,
+  renderJournalPage,
+} from "./journal.mjs";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 export const sitePages = [
@@ -14,6 +19,7 @@ export const sitePages = [
   "about",
   "privacy",
   "play",
+  ...journalPages,
 ];
 const components = new Set([
   "header",
@@ -25,10 +31,12 @@ const components = new Set([
 /** Only repository-owned partials are supported; no template evaluation or user HTML. */
 export async function renderWebsitePage(page) {
   if (!sitePages.includes(page)) throw new RangeError("Unknown website page");
-  let html = await readFile(
-    resolve(root, "public/website", `${page}.html`),
-    "utf8",
-  );
+  const isJournalPage = journalPages.includes(page);
+  let html = isJournalPage
+    ? renderJournalPage(page)
+    : await readFile(resolve(root, "public/website", `${page}.html`), "utf8");
+  if (page === "culture")
+    html = html.replace("<!-- journal:issue -->", renderJournalIssue());
   for (const match of [...html.matchAll(/<!-- component:([\w-]+) -->/g)]) {
     if (!components.has(match[1])) throw new Error("Unknown website component");
     let partial = await readFile(
@@ -36,7 +44,11 @@ export async function renderWebsitePage(page) {
       "utf8",
     );
     partial = partial.replace(/\{\{nav:(\w+)\}\}/g, (_, active) =>
-      active === page ? ' class="active" aria-current="page"' : "",
+      active === page
+        ? ' class="active" aria-current="page"'
+        : isJournalPage && active === "culture"
+          ? ' class="active" aria-current="location"'
+          : "",
     );
     partial = partial
       .replaceAll(

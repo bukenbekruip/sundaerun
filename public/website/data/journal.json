@@ -1,0 +1,304 @@
+[
+  {
+    "slug": "mazda-mx-5",
+    "title": "Why Mazda kept the MX-5 small",
+    "deck": "What an unassuming Japanese roadster got right about the simple pleasure of driving.",
+    "category": "History",
+    "heroAlt": "Illustration of a stock red first-generation Mazda MX-5 on a quiet Cape Peninsula road",
+    "imageCaption": "AI-generated editorial illustration",
+    "pages": [
+      {
+        "title": "A roof you put down by hand",
+        "paragraphs": [
+          "There’s a small pleasure in putting a soft top down by hand. You undo the catches, fold it back and get on with the day. Mazda could have made that more elaborate. For the first MX-5, it decided not to.",
+          "The original arrived at the 1989 Chicago Auto Show with two seats and a 1.6-litre engine that didn’t need a turbo. Mazda had considered other layouts, including front-wheel drive and a mid-engine design. It settled on the one most familiar to roadster drivers: engine up front, drive to the back. Familiar didn’t mean the details were easy."
+        ]
+      },
+      {
+        "title": "Where the effort went",
+        "paragraphs": [
+          "The MX-5 team used an aluminium bonnet to save weight over the front. It gave the car double-wishbone suspension at all four corners, a more involved layout that lets engineers control how the wheels tilt as they move. It also added a rigid frame connecting the gearbox and differential, the part that lets the rear wheels turn at different speeds around a corner. Mazda wanted the drivetrain to feel more direct when you changed gear.",
+          "None of that is as easy to put on a poster as a power number. But it tells you what the team was spending its time on: making the small movements you repeat on every drive feel right."
+        ]
+      },
+      {
+        "title": "An ordinary bend",
+        "paragraphs": [
+          "Mazda called the guiding idea jinba ittai: horse and rider as one. In a car, that comes down to something you can notice in an ordinary bend. Does it follow the line you expected when you turned the wheel? Do the controls give you enough information to make the next move without guessing?",
+          "There’s no requirement here for a mountain pass, a track or a perfect stretch of weather. The original MX-5 makes its point on a quiet road to breakfast. You notice how satisfying one gear change was and start looking forward to the next one."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "label": "Debut",
+        "value": "Chicago, 1989"
+      },
+      {
+        "label": "Engine",
+        "value": "1.6-litre, naturally aspirated"
+      },
+      {
+        "label": "Layout",
+        "value": "Front engine, rear-wheel drive"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mazda: the Chicago debut",
+        "url": "https://newsroom.mazda.com/en/publicity/release/2009/200902/090212a.html"
+      },
+      {
+        "label": "Mazda: the roadster’s origins",
+        "url": "https://www.mazda.com/en/about/history/greatcar/roadster/01/"
+      },
+      {
+        "label": "Mazda: development concept",
+        "url": "https://www.mazda.com/en/about/history/greatcar/roadster/02/"
+      },
+      {
+        "label": "Mazda: engineering decisions",
+        "url": "https://www.mazda.com/en/about/history/greatcar/roadster/03/"
+      }
+    ],
+    "motif": "Front engine → gearbox → rear wheels",
+    "width": 1440,
+    "height": 847
+  },
+  {
+    "slug": "ford-sierra-xr8",
+    "title": "Why South Africa put a V8 in a Ford Sierra",
+    "deck": "A race rule, a Mustang engine and the engineering that made them fit inside a family hatchback.",
+    "category": "South African history",
+    "heroAlt": "Period-inspired illustration of a white Ford Sierra XR8 with blue stripes",
+    "imageCaption": "AI-generated editorial illustration",
+    "pages": [
+      {
+        "title": "The rule that made the car",
+        "paragraphs": [
+          "Take away the blue pinstripes and the two-level rear spoiler and you’re looking at a Ford Sierra: a five-door hatchback with room for the family. Under the bonnet of this particular one, though, was a 5.0-litre V8 from a Mustang.",
+          "Ford South Africa wanted a Sierra that could compete in local Group 1 racing. To qualify, it had to build a minimum number of road cars. That’s homologation: the road car proves the race car is based on something people can actually buy. Ford built 250 production XR8s. The big engine gets most of the attention now, but the race rule is why there was a road-going XR8 at all."
+        ]
+      },
+      {
+        "title": "It didn’t fit",
+        "paragraphs": [
+          "When project engineer Brian Gush recalled the first attempt to fit the V8, the obstacle wasn’t some grand theoretical problem. The water pump fouled the beam that carried the bonnet latch. And even if the engine went in, the standard Sierra’s gearbox and rear driveline weren’t up to the torque.",
+          "The team used a Granada five-speed with a shortened input shaft, a different differential and driveshafts made for the job. They fitted disc brakes at all four wheels and machined the Ronal alloys to clear the calipers. Look at the front wheel next time you see an XR8. One of the project’s most interesting engineering decisions is hiding right behind it."
+        ]
+      },
+      {
+        "title": "A local answer",
+        "paragraphs": [
+          "In 1985, John Gibb and Serge Damseaux raced the XR8 in South Africa’s Group 1 championship. The road cars went out in white with three thin blue stripes and grey trim. You could recognise one without hearing it start, provided you knew what to look for.",
+          "What makes the XR8 worth remembering isn’t simply that Ford South Africa put a big engine in a smallish car. The team had a local problem and built a car specific to it. The engine came from America. The body was familiar overseas. It took local engineers, working to local racing rules, to make those ingredients into something you couldn’t buy anywhere else."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "label": "Engine",
+        "value": "5.0-litre Mustang-derived V8"
+      },
+      {
+        "label": "Gearbox",
+        "value": "Granada five-speed manual"
+      },
+      {
+        "label": "Production",
+        "value": "250 road cars"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ford South Africa: heritage archive",
+        "url": "https://media.ford.com/content/dam/fordmedia/fmea/South-Africa/2020/09/11/11-sep-20-heritage-models-release-568501.pdf#page=2"
+      },
+      {
+        "label": "Project engineer Brian Gush: interview",
+        "url": "https://www.classiccarafrica.com/articles/ford-ging-ahead/"
+      }
+    ],
+    "motif": "Mustang V8 → Granada five-speed → rear axle",
+    "width": 1440,
+    "height": 960
+  },
+  {
+    "slug": "chapmans-peak-drive",
+    "title": "The work behind Chapman’s Peak Drive",
+    "deck": "The view gets the photographs. The road itself tells a longer story.",
+    "category": "Cape roads",
+    "heroAlt": "Illustration of an Atlantic cliff road inspired by Chapman’s Peak Drive",
+    "imageCaption": "AI-generated editorial illustration",
+    "pages": [
+      {
+        "title": "A road cut into the mountain",
+        "paragraphs": [
+          "From the Hout Bay side, Chapman’s Peak Drive looks like someone drew a line across the mountain just above the water. It’s a neat line from a distance. Up close, the road sits between an Atlantic drop and cliffs that were never going to make the job easy.",
+          "Construction began in 1915. Much of the work relied on people compelled to labour as prisoners, a part of the road’s history worth remembering alongside the engineering. The route opened in 1922, linking Hout Bay and Noordhoek. The journey now feels short enough to do before breakfast. Making it possible took seven years."
+        ]
+      },
+      {
+        "title": "When the mountain moves",
+        "paragraphs": [
+          "Look up from one of the pull-offs and you can see the geology that gives the road its shape: steep Table Mountain sandstone sitting on Cape granite. Weathering can loosen material on the slope. After a wildfire in 2000, widespread rockfalls left the drive impassable. Clearing the debris was only the beginning; the road needed a way to deal with the next fall.",
+          "The rebuild used different defences for different spots. Catch fences absorb the energy of falling rocks. Where the road sits under a concrete shelter, the canopy protects the carriageway while leaving the seaward side open. The drive reopened as a toll road in December 2003."
+        ]
+      },
+      {
+        "title": "The part you don’t see",
+        "paragraphs": [
+          "Reopening didn’t put an end to the work. Heavy rain damaged catch fences in 2004, and further repairs and upgrades preceded another reopening in 2009. Engineers still inspect the slopes and protection systems, clear debris and repair damaged barriers. Weather or maintenance can close the route, so check its status before setting off.",
+          "The next time you go, pull in at a designated lookout and give yourself a minute. The bends make the road worth driving, but it’s hard to take in the layers in the cliff, the nets above you and the water below you all at once. That’s a reason to stop, not a reason to hurry to Noordhoek."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "label": "Construction began",
+        "value": "1915"
+      },
+      {
+        "label": "First opened",
+        "value": "1922"
+      },
+      {
+        "label": "Reopened as a toll road",
+        "value": "2003"
+      }
+    ],
+    "sources": [
+      {
+        "label": "SANParks: heritage and geology",
+        "url": "https://www.sanparks.org/parks/table-mountain/explore/heritage/chapmans-peak"
+      },
+      {
+        "label": "Western Cape Provincial Parliament: engineering and maintenance",
+        "url": "https://www.wcpp.gov.za/sites/default/files/ATC%2084%20-%2026%20August%202025%20E.pdf#page=5"
+      },
+      {
+        "label": "City of Cape Town: coastal guide",
+        "url": "https://resource.capetown.gov.za/documentcentre/Documents/Graphics%20and%20educational%20material/CCT_Beaches_-_a_diversity_of_coastal_treasures_2009.pdf#page=74"
+      }
+    ],
+    "motif": "Hout Bay → Chapman’s Peak → Noordhoek",
+    "width": 1440,
+    "height": 960
+  },
+  {
+    "slug": "lexus-steer-by-wire",
+    "title": "The steering wheel that isn’t connected",
+    "deck": "Lexus removes the mechanical link between your hands and the front wheels. What comes back matters just as much as what goes out.",
+    "category": "Technology",
+    "heroAlt": "Conceptual illustration of a steering yoke signalling to a front axle",
+    "imageCaption": "AI-generated editorial illustration",
+    "pages": [
+      {
+        "title": "Where the column used to be",
+        "paragraphs": [
+          "Turn the wheel in a conventional car and a shaft carries that movement to the steering gear, even if an electric motor is helping you. In the Lexus RZ 550e F Sport’s steer-by-wire system, the mechanical link is gone. An electronic signal tells a motor at the front axle to turn the wheels.",
+          "The most obvious change is the compact, open steering wheel in the cabin. The less obvious one is the freedom to decide how much the tyres turn for any given movement of your hands. That relationship used to be set mainly by the steering hardware. Here, it can change as you drive."
+        ]
+      },
+      {
+        "title": "A different ratio in the car park",
+        "paragraphs": [
+          "Think of reversing into a tight bay. You can spend most of the manoeuvre feeding a round wheel through your hands. Lexus uses a quicker ratio at low speed, so a smaller movement at the wheel can produce a bigger movement at the tyres. At higher speeds it goes the other way, helping the car respond more gently to a small correction.",
+          "Lexus says the wheel moves about 200 degrees from straight ahead to full lock in either direction. That’s 200 degrees each way, not 200 degrees from lock to lock. The gain isn’t necessarily a tighter turning circle. It’s less work for your hands."
+        ]
+      },
+      {
+        "title": "What the road says back",
+        "paragraphs": [
+          "Steering has always been a conversation. You tell the car where to go; the tyres tell you something about what’s under them. Lexus says its front-axle actuator senses forces at the wheels, then a second actuator feeds selected information back through the steering wheel.",
+          "A sharp kick from a rough surface is one thing you might be happy to lose. The harder question is what happens to the smaller changes in resistance that help you read a bend. A parking bay can show why the system is useful. A wet, uneven corner is where we’d want to judge whether the feedback is worth listening to."
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "label": "Steering travel",
+        "value": "About 200° each way"
+      },
+      {
+        "label": "Steering ratio",
+        "value": "Changes with speed"
+      },
+      {
+        "label": "Mechanical link",
+        "value": "None in the steer-by-wire system"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lexus: steering system and feedback",
+        "url": "https://newsroom.lexus.eu/lexus-steer-by-wire-driving-reinvented/"
+      },
+      {
+        "label": "Lexus: the RZ technical overview",
+        "url": "https://newsroom.lexus.eu/the-new-lexus-rz-more-power-efficiency-and-driving-rewards/"
+      }
+    ],
+    "motif": "Hand input → electronic signal → front wheels",
+    "width": 1440,
+    "height": 960
+  },
+  {
+    "slug": "porsche-electric-turbo",
+    "title": "When a turbo becomes a generator",
+    "deck": "Porsche uses electricity to get the turbo spinning, then lets the spinning turbo make electricity of its own.",
+    "category": "Technology",
+    "heroAlt": "Conceptual cutaway illustration of a turbocharger with a motor on its shaft",
+    "imageCaption": "AI-generated editorial illustration",
+    "pages": [
+      {
+        "title": "Waiting for boost",
+        "paragraphs": [
+          "A turbocharger does two jobs on one shaft. Exhaust gas spins a turbine on one end; a compressor on the other pushes more air into the engine. It’s a good way to make power from a compact engine, but the turbo takes time to speed up after you ask for more throttle. That pause is turbo lag.",
+          "On the 911 Carrera GTS T-Hybrid, Porsche puts a small electric motor directly on the turbo’s shaft. It can help spin the compressor up sooner, before the exhaust flow has built. How quickly power arrives can change the character of an engine long before you reach its headline power number."
+        ]
+      },
+      {
+        "title": "The energy goes both ways",
+        "paragraphs": [
+          "Once the turbo is spinning hard enough, the same machine can work as a generator. Taking energy off the shaft helps control boost. A conventional wastegate does that job by routing some exhaust around the turbine; this Porsche system does without one.",
+          "Porsche says the turbo can produce up to 11 kW of electrical power, which can help charge the battery or feed the separate motor built into the gearbox. That distinction matters: the turbo motor spins the turbo; the gearbox motor can help drive the car. Electricity links the two, but they’re doing different things."
+        ]
+      },
+      {
+        "title": "A hybrid built around response",
+        "paragraphs": [
+          "The GTS has a 3.6-litre flat-six and a 400-volt battery with 1.9 kWh of gross capacity. That modest storage figure makes more sense when you consider what it’s for: moving energy around as the driver accelerates or slows, rather than providing a trip’s worth of electric range.",
+          "Porsche also says the complete car gained 50 kg over its predecessor. That’s the trade-off worth keeping in view. The turbo gets a clever new way to wake up, but the car gains a battery, motors and power electronics to make it happen. The part we’d want to judge from the driver’s seat is simple: how naturally does the engine answer your right foot?"
+        ]
+      }
+    ],
+    "facts": [
+      {
+        "label": "Battery capacity",
+        "value": "1.9 kWh gross"
+      },
+      {
+        "label": "Turbo generation",
+        "value": "Up to 11 kW"
+      },
+      {
+        "label": "Weight increase",
+        "value": "50 kg, per Porsche"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Porsche: drivetrain technical notes",
+        "url": "https://newsroom.porsche.com/en/press-kits/911/Drive-technology--engine-and-gearbox.html"
+      },
+      {
+        "label": "Porsche: 911 Carrera GTS T-Hybrid launch",
+        "url": "https://newsroom.porsche.com/en/2024/products/porsche-new-911-world-premiere-hybrid-36322.html"
+      }
+    ],
+    "motif": "Battery ↔ electric motor ↔ turbo shaft",
+    "width": 1440,
+    "height": 960
+  }
+]
