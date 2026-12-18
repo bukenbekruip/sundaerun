@@ -156,8 +156,7 @@
   color: #554c40;
 }
 .jr-hero,
-.jr-detail,
-.jr-diagram {
+.jr-detail {
   margin: 0;
 }
 .jr-hero img,
@@ -175,8 +174,7 @@
   object-fit: cover;
 }
 .jr-hero figcaption,
-.jr-detail figcaption,
-.jr-diagram figcaption {
+.jr-detail figcaption {
   font-size: 0.7rem;
   letter-spacing: 0.05em;
   color: #544f42;
@@ -245,18 +243,28 @@
   margin: 0.15rem 0 0;
   font-size: 0.9rem;
 }
-.jr-diagram {
-  background: var(--jr-green);
-  color: #fff7e8;
-  padding: 0.9rem 0.9rem 0.7rem;
+.jr-callout {
+  background: var(--jr-tint);
+  border-left: 3px solid var(--jr-green);
+  padding: clamp(1rem, 3vw, 1.55rem);
 }
-.jr-diagram svg {
-  display: block;
-  width: 100%;
-  height: auto;
+.jr-callout .jr-kicker {
+  margin: 0 0 0.45rem;
 }
-.jr-diagram figcaption {
-  color: #fff7e8;
+.jr-callout h3 {
+  margin: 0;
+  font-family: var(--jr-serif);
+  font-size: clamp(1.3rem, 2.5vw, 1.82rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  color: var(--jr-green);
+}
+.jr-callout .jr-callout-copy {
+  margin: 0.65rem 0 0;
+  color: var(--jr-ink);
+  font-size: 0.91rem;
+  line-height: 1.55;
 }
 .jr-sources ul {
   margin: 0;

@@ -41,7 +41,14 @@ test("every feature presents four sections, all images and sources in one docume
     assert.equal($("main h1").text(), story.title);
     assert.equal($(".jr-section").length, 4);
     assert.equal($(".jr-hero img, .jr-detail img").length, 2);
-    assert.equal($(".jr-diagram svg").length, 1);
+    assert.equal($(".jr-diagram").length, 0);
+    assert.equal($("#section-3 .jr-callout").length, 1);
+    assert.equal($("#section-3 .jr-callout h3").text(), story.callout.title);
+    assert.equal(
+      $("#section-3 .jr-callout .jr-kicker").text(),
+      story.callout.kicker,
+    );
+    assert.equal($("#section-3 .jr-callout-copy").text(), story.callout.text);
     assert.equal($(".jr-sources a").length, story.sources.length);
     assert.equal(
       $('a[href="culture.html"][aria-current="location"]').length,

@@ -73,9 +73,13 @@
         "url": "https://newsroom.mazda.com/en/publicity/release/2014/201409/140904a.html"
       }
     ],
-    "motif": "Front engine → gearbox → rear wheels",
     "width": 1440,
-    "height": 847
+    "height": 847,
+    "callout": {
+      "kicker": "Design note",
+      "title": "Spend the weight where it matters",
+      "text": "An aluminium bonnet saved weight over the nose. A rigid drivetrain frame made gear changes feel more direct."
+    }
   },
   {
     "slug": "ford-sierra-xr8",
@@ -143,9 +147,13 @@
         "url": "https://www.ford.co.za/about-ford/newsroom/2024/our-ford-stories-timeless-classics/"
       }
     ],
-    "motif": "Mustang V8 → Granada five-speed → rear axle",
     "width": 1440,
-    "height": 960
+    "height": 960,
+    "callout": {
+      "kicker": "Engineering note",
+      "title": "The clue is behind the wheel",
+      "text": "Ford machined the Ronal alloys to clear the brake calipers."
+    }
   },
   {
     "slug": "chapmans-peak-drive",
@@ -217,9 +225,13 @@
         "url": "https://www.maccaferri.com/za/success-stories/chapmans-peak-drive"
       }
     ],
-    "motif": "Hout Bay → Chapman’s Peak → Noordhoek",
     "width": 1440,
-    "height": 960
+    "height": 960,
+    "callout": {
+      "kicker": "Road engineering",
+      "title": "A roof, open to the sea",
+      "text": "The concrete shelter protects the road from above without closing off the ocean side."
+    }
   },
   {
     "slug": "lexus-steer-by-wire",
@@ -283,9 +295,13 @@
         "url": "https://newsroom.lexus.eu/the-new-lexus-rz-more-power-efficiency-and-driving-rewards/"
       }
     ],
-    "motif": "Hand input → electronic signal → front wheels",
     "width": 1440,
-    "height": 960
+    "height": 960,
+    "callout": {
+      "kicker": "How it works",
+      "title": "Steering is a two-way signal",
+      "text": "One actuator turns the front wheels. Another sends selected road feedback back to the driver’s hands."
+    }
   },
   {
     "slug": "porsche-electric-turbo",
@@ -349,8 +365,12 @@
         "url": "https://newsroom.porsche.com/en/2024/products/porsche-new-911-world-premiere-hybrid-36322.html"
       }
     ],
-    "motif": "Battery ↔ electric motor ↔ turbo shaft",
     "width": 1440,
-    "height": 960
+    "height": 960,
+    "callout": {
+      "kicker": "How it works",
+      "title": "One shaft, two jobs",
+      "text": "The motor spins the turbo up sooner. As a generator, it takes energy off the same shaft to control boost."
+    }
   }
 ]

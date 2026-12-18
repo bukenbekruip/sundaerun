@@ -58,29 +58,12 @@ const readTime = (story) =>
 
 const hero = (story, className = "", lazy = false) =>
   `<img class="${className}" src="assets/journal/${story.slug}.webp" alt="${esc(story.heroAlt)}" width="${story.width}" height="${story.height}" ${lazy ? 'loading="lazy"' : 'fetchpriority="high"'} />`;
-const motifs = {
-  mx5: '<path d="M39 88h222M58 88l11-17 49-8 33-29 53 2 23 27 30 11 9 14M129 62l26-20h42l17 20"/><circle cx="92" cy="88" r="16"/><circle cx="229" cy="88" r="16"/>',
-  sierra:
-    '<path d="M39 86h219l-7-20-26-4-21-30h-66L97 60l-43 6zm67-24 36-22h54l16 22m-56-22v22"/><circle cx="91" cy="86" r="16"/><circle cx="224" cy="86" r="16"/>',
-  road: '<path d="M33 113l40-63 22 30 42-59 29 38 21-20 73 74M103 113c0-33 98-23 82-42-9-11-64-9-57-23 3-6 18-10 25-15M143 113c0-25 88-22 71-43-10-13-64-10-58-22"/><path d="M41 28h27m-14-13v27"/>',
-  steering:
-    '<circle cx="75" cy="63" r="31"/><circle cx="75" cy="63" r="9"/><path d="M44 60h22m18 0h22M75 72v22m32-31h29m33 0h23m18 0h31m-61-13 13 13-13 13"/><rect x="136" y="50" width="32" height="26" rx="4"/><rect x="242" y="39" width="17" height="48" rx="4"/>',
-  turbo:
-    '<circle cx="166" cy="63" r="41"/><circle cx="166" cy="63" r="11"/><path d="M125 63H46m32-17 18 17-18 17m129-17h47m-13-13 13 13-13 13M166 52c-6-14-15-20-23-21m13 26c-20 2-24 16-24 22m35-5c8 17 19 18 28 18m-20-32c15-5 18-20 15-29"/>',
-};
-const motifKey = (story) =>
-  story.diagram ??
-  (/sierra|xr8/.test(story.slug)
-    ? "sierra"
-    : /peak|road|pass/.test(story.slug)
-      ? "road"
-      : /lexus|steering|steer/.test(story.slug)
-        ? "steering"
-        : /mazda|mx-5|mx5/.test(story.slug)
-          ? "mx5"
-          : "turbo");
-const diagram = (story) =>
-  `<figure class="jr-diagram"><svg viewBox="0 0 300 128" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${motifs[motifKey(story)] ?? motifs.turbo}</svg><figcaption>${esc(story.motif || "Editorial illustration · not to scale")}</figcaption></figure>`;
+const callout = ({ kicker, title, text }) =>
+  `<aside class="jr-callout" aria-labelledby="jr-callout-heading">
+    <p class="jr-kicker">${esc(kicker)}</p>
+    <h3 id="jr-callout-heading">${esc(title)}</h3>
+    <p class="jr-callout-copy">${esc(text)}</p>
+  </aside>`;
 const note = (story) =>
   esc(story.imageCaption || "Generated editorial illustration");
 const facts = (story) =>
@@ -119,7 +102,7 @@ function renderSection(story, section, i) {
     n === 2
       ? `<div class="jr-companion"><figure class="jr-detail">${hero(story, "", true)}<figcaption>Detail · ${note(story)}</figcaption></figure>${facts(story)}</div>`
       : n === 3
-        ? `<div class="jr-companion">${diagram(story)}</div>`
+        ? callout(story.callout)
         : n === story.pages.length
           ? sources(story)
           : "";
