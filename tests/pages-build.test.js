@@ -4,6 +4,7 @@ import { mkdtemp, mkdir, readFile, writeFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { buildPages, websitePages } from "../scripts/build-pages.mjs";
+import { canonicalJournalPage } from "../scripts/journal.mjs";
 
 async function fixture(fn, domain = "www.sundaerun.com") {
   const root = await mkdtemp(join(tmpdir(), "sundae-pages-"));
@@ -87,7 +88,8 @@ test("Pages serves the brand homepage, isolates game assets and retains legacy w
       "unchanged-website-resource",
     );
     for (const page of websitePages) {
-      const path = page === "index" ? "/" : `/${page}.html`;
+      const path =
+        page === "index" ? "/" : `/${canonicalJournalPage(page)}.html`;
       for (const prefix of ["", "website/"])
         assert.ok(
           (
@@ -99,10 +101,15 @@ test("Pages serves the brand homepage, isolates game assets and retains legacy w
       await readFile(join(root, "garage/index.html"), "utf8"),
       /https:\/\/www.sundaerun.com\/garage\//,
     );
-    assert.match(
-      await readFile(join(root, "sitemap.xml"), "utf8"),
-      /https:\/\/www.sundaerun.com\/shop.html/,
-    );
+    const sitemap = await readFile(join(root, "sitemap.xml"), "utf8");
+    assert.match(sitemap, /https:\/\/www.sundaerun.com\/shop.html/);
+    for (const page of websitePages.filter((page) =>
+      page.startsWith("journal-"),
+    ))
+      assert.equal(
+        sitemap.includes(`/${page}.html<`),
+        canonicalJournalPage(page) === page,
+      );
   });
 });
 

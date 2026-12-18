@@ -149,9 +149,6 @@
   line-height: 1.01;
   margin: 0.5rem 0 0.65rem;
 }
-.jr-inside h1 {
-  font-size: clamp(2rem, 5vw, 4rem);
-}
 .jr-deck {
   max-width: 42rem;
   font: italic clamp(1.05rem, 2vw, 1.35rem) / 1.4 var(--jr-serif);
@@ -210,7 +207,7 @@
 .jr-copy p:last-child {
   margin-bottom: 0;
 }
-.jr-opening .jr-copy p:first-child::first-letter {
+.jr-first-section .jr-copy p:first-child::first-letter {
   color: var(--jr-red);
   font-weight: 700;
   font-size: 2.15em;
@@ -273,59 +270,50 @@
   color: var(--jr-green);
   text-underline-offset: 0.15rem;
 }
-.jr-pager {
+.jr-section {
+  margin-block: clamp(1.75rem, 4.5vw, 3rem);
+  padding-top: 1.15rem;
   border-top: 1px solid var(--jr-line);
-  margin-top: 2rem;
-  padding-top: 0.9rem;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.7rem 1.25rem;
+  scroll-margin-top: 7.4rem;
 }
-.jr-numbered,
-.jr-turn {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.45rem;
+.jr-first-section {
+  padding-top: 0;
+  border-top: 0;
+  margin-top: 1.4rem;
 }
-.jr-pager a {
-  min-height: 44px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.3rem;
+.jr-section-head {
+  margin: 0 0 1.05rem;
+  display: flex;
+  gap: 0.72rem;
+  align-items: baseline;
+}
+.jr-section-no {
+  flex: 0 0 auto;
+  color: var(--jr-red);
+  font-family: var(--jr-serif);
+  font-weight: 700;
+  font-size: clamp(1.16rem, 2.5vw, 1.55rem);
+}
+.jr-section-head h2 {
   color: var(--jr-green);
-  font-weight: 800;
-  font-size: 0.83rem;
-  text-underline-offset: 0.14rem;
+  font-family: var(--jr-serif);
+  font-size: clamp(1.65rem, 4vw, 2.65rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin: 0;
 }
-.jr-numbered a {
-  min-width: 44px;
-  border: 1px solid var(--jr-line);
-  text-decoration: none;
-}
-.jr-numbered a[aria-current="step"] {
-  color: white;
-  background: var(--jr-green);
-  border-color: var(--jr-green);
-}
-.jr-turn a {
-  padding-inline: 0.43rem;
-}
-.jr-turn .jr-next {
-  background: var(--jr-green);
-  color: white;
-  padding-inline: 0.8rem;
+.jr-layout > .jr-sources {
+  margin-top: 0;
 }
 .jr-folio {
   margin-top: 1rem;
   border-top: 2px solid var(--jr-green);
   padding-top: 0.6rem;
 }
-.jr-folio span:last-child {
-  color: var(--jr-red);
+.jr-folio a {
+  color: var(--jr-green);
+  padding-block: 0.55rem;
+  text-underline-offset: 0.15rem;
 }
 @media (max-width: 760px) {
   .jr-grid {
@@ -345,12 +333,5 @@
 @media (max-width: 520px) {
   .jr-grid {
     grid-template-columns: 1fr;
-  }
-  .jr-pager {
-    display: block;
-  }
-  .jr-turn {
-    justify-content: space-between;
-    margin-top: 0.7rem;
   }
 }

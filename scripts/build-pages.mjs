@@ -10,6 +10,7 @@ import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { withSecurityPolicy } from "./security-policy.mjs";
 import { sitePages } from "./website.mjs";
+import { canonicalJournalPage } from "./journal.mjs";
 
 export const websitePages = sitePages;
 export const officialDomain = "www.sundaerun.com";
@@ -53,7 +54,7 @@ export async function buildPages(dist) {
   );
   for (const page of websitePages) {
     let html = await readFile(resolve(dist, "website", `${page}.html`), "utf8");
-    const path = page === "index" ? "/" : `/${page}.html`;
+    const path = page === "index" ? "/" : `/${canonicalJournalPage(page)}.html`;
     const rootHtml = canonical(
       html.replace('href="../index.html"', 'href="./garage/"'),
       path,
@@ -77,6 +78,7 @@ export async function buildPages(dist) {
     `User-agent: *\nAllow: /\nSitemap: https://${officialDomain}/sitemap.xml\n`,
   );
   const paths = websitePages
+    .filter((page) => canonicalJournalPage(page) === page)
     .map((page) => (page === "index" ? "/" : `/${page}.html`))
     .concat("/garage/");
   await writeFile(

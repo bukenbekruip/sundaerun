@@ -27,6 +27,14 @@
           "Mazda called the guiding idea jinba ittai: horse and rider as one. In a car, that comes down to something you can notice in an ordinary bend. Does it follow the line you expected when you turned the wheel? Do the controls give you enough information to make the next move without guessing?",
           "There’s no requirement here for a mountain pass, a track or a perfect stretch of weather. The original MX-5 makes its point on a quiet road to breakfast. You notice how satisfying one gear change was and start looking forward to the next one."
         ]
+      },
+      {
+        "title": "A hundred kilos back",
+        "paragraphs": [
+          "By the time Mazda revealed the fourth-generation MX-5 in 2014, the original had been around for 25 years. It would have been easy to mark the occasion with a paint colour or a badge. Instead, Mazda made the new car the most compact MX-5 yet and said it weighed more than 100 kilograms less than the model it replaced.",
+          "The number matters because weight is with you all the time. The brakes have less mass to slow when you come up behind traffic. The tyres have less mass to persuade into a turn. You don’t need to take an MX-5 anywhere near its limit for those things to matter.",
+          "That doesn’t make the fourth generation a remake of the first. The pop-up lamps didn’t come back, and the two cars look little alike parked side by side. What came back was the willingness to spend a lot of engineering effort making a car small. It’s a better tribute than a badge because you can feel it from behind the wheel."
+        ]
       }
     ],
     "facts": [
@@ -59,6 +67,10 @@
       {
         "label": "Mazda: engineering decisions",
         "url": "https://www.mazda.com/en/about/history/greatcar/roadster/03/"
+      },
+      {
+        "label": "Mazda: the fourth-generation MX-5 reveal",
+        "url": "https://newsroom.mazda.com/en/publicity/release/2014/201409/140904a.html"
       }
     ],
     "motif": "Front engine → gearbox → rear wheels",
@@ -93,6 +105,14 @@
           "In 1985, John Gibb and Serge Damseaux raced the XR8 in South Africa’s Group 1 championship. The road cars went out in white with three thin blue stripes and grey trim. You could recognise one without hearing it start, provided you knew what to look for.",
           "What makes the XR8 worth remembering isn’t simply that Ford South Africa put a big engine in a smallish car. The team had a local problem and built a car specific to it. The engine came from America. The body was familiar overseas. It took local engineers, working to local racing rules, to make those ingredients into something you couldn’t buy anywhere else."
         ]
+      },
+      {
+        "title": "The clues worth keeping",
+        "paragraphs": [
+          "A V8 under the bonnet tells you what’s in a Sierra now. It can’t tell you how the car left Ford. If one turns up at a show, ask the owner about its history before you ask them to start it. An old brochure, a delivery record or a photograph from early in the car’s life can tell you more than the badge on the hatch.",
+          "That distinction matters even if a car has been restored. Paint can be renewed and a tired engine can be rebuilt. What’s harder to replace is any record of which parts came with the car and which ones a later owner changed. A clearly documented conversion can have an interesting story of its own without borrowing the XR8’s.",
+          "Ford still singles out the XR8 in its South African heritage series. The things that make it worth preserving aren’t just the things you’d polish: the wheel that clears a particular brake caliper, the choice of gearbox, and the details the engineers changed to get a familiar family car onto a local grid."
+        ]
       }
     ],
     "facts": [
@@ -117,6 +137,10 @@
       {
         "label": "Project engineer Brian Gush: interview",
         "url": "https://www.classiccarafrica.com/articles/ford-ging-ahead/"
+      },
+      {
+        "label": "Ford South Africa: Timeless Classics",
+        "url": "https://www.ford.co.za/about-ford/newsroom/2024/our-ford-stories-timeless-classics/"
       }
     ],
     "motif": "Mustang V8 → Granada five-speed → rear axle",
@@ -151,6 +175,14 @@
           "Reopening didn’t put an end to the work. Heavy rain damaged catch fences in 2004, and further repairs and upgrades preceded another reopening in 2009. Engineers still inspect the slopes and protection systems, clear debris and repair damaged barriers. Weather or maintenance can close the route, so check its status before setting off.",
           "The next time you go, pull in at a designated lookout and give yourself a minute. The bends make the road worth driving, but it’s hard to take in the layers in the cliff, the nets above you and the water below you all at once. That’s a reason to stop, not a reason to hurry to Noordhoek."
         ]
+      },
+      {
+        "title": "A roof with one side open",
+        "paragraphs": [
+          "The half-tunnel makes more sense when you picture the road in cross-section. There’s a cliff immediately on one side of the carriageway and a drop on the other. The concrete roof protects the roadway from above without enclosing the ocean side, so daylight still comes into the space you drive through.",
+          "At the ends of the shelter, the exposed road posed a different problem. Maccaferri, which worked on the rebuild, records that two reinforced-concrete canopies were built next to the half-tunnel to protect those stretches from falling rock. From the driver’s seat it feels like a brief change in the light. On the drawing board, joining the covered and uncovered sections was an engineering problem in its own right.",
+          "If you’re doing the road with someone who’s never seen it before, swap seats for the return leg if you can. The passenger can notice the exact moment the concrete ends and the Atlantic fills the window again. It’s a detail you miss when you’re doing the sensible thing and watching your lane."
+        ]
       }
     ],
     "facts": [
@@ -179,6 +211,10 @@
       {
         "label": "City of Cape Town: coastal guide",
         "url": "https://resource.capetown.gov.za/documentcentre/Documents/Graphics%20and%20educational%20material/CCT_Beaches_-_a_diversity_of_coastal_treasures_2009.pdf#page=74"
+      },
+      {
+        "label": "Maccaferri: the reinforced canopies at Chapman’s Peak",
+        "url": "https://www.maccaferri.com/za/success-stories/chapmans-peak-drive"
       }
     ],
     "motif": "Hout Bay → Chapman’s Peak → Noordhoek",
@@ -212,6 +248,14 @@
         "paragraphs": [
           "Steering has always been a conversation. You tell the car where to go; the tyres tell you something about what’s under them. Lexus says its front-axle actuator senses forces at the wheels, then a second actuator feeds selected information back through the steering wheel.",
           "A sharp kick from a rough surface is one thing you might be happy to lose. The harder question is what happens to the smaller changes in resistance that help you read a bend. A parking bay can show why the system is useful. A wet, uneven corner is where we’d want to judge whether the feedback is worth listening to."
+        ]
+      },
+      {
+        "title": "What happens when the first system fails?",
+        "paragraphs": [
+          "Ordinary electric power steering and steer-by-wire aren’t the same thing. In a conventional electrically assisted setup, the assist motor helps your arms, but there’s still a mechanical connection to the steering gear. If the assist drops away, that connection remains. Without a steering column, the fallback has to live somewhere else.",
+          "Lexus says its RZ system duplicates steering-system components and has a separate backup power supply. Those provisions address two different questions: what happens if a component in the control system stops working, and what happens if its usual source of electricity goes away? A spare controller alone wouldn’t answer the second one.",
+          "That backup system may be less visible than the unusual wheel, but it’s a more consequential change. A test drive can tell you whether the new ratio feels natural and whether the feedback helps you place the car. It can’t establish how the backup behaves. For that, the manufacturer’s design claim and independent testing are different kinds of evidence."
         ]
       }
     ],
@@ -270,6 +314,14 @@
         "paragraphs": [
           "The GTS has a 3.6-litre flat-six and a 400-volt battery with 1.9 kWh of gross capacity. That modest storage figure makes more sense when you consider what it’s for: moving energy around as the driver accelerates or slows, rather than providing a trip’s worth of electric range.",
           "Porsche also says the complete car gained 50 kg over its predecessor. That’s the trade-off worth keeping in view. The turbo gets a clever new way to wake up, but the car gains a battery, motors and power electronics to make it happen. The part we’d want to judge from the driver’s seat is simple: how naturally does the engine answer your right foot?"
+        ]
+      },
+      {
+        "title": "Where the alternator went",
+        "paragraphs": [
+          "There’s a less obvious change elsewhere in the engine bay: the accessory belt is gone. Porsche electrified the air-conditioning compressor, and the motor in the gearbox takes over the jobs of the starter and alternator. Some of the work that used to be done by separate hardware now happens in a part that also helps drive the car.",
+          "That frees up space above the flat-six for two pieces of electrical equipment: the inverter that controls the motor’s electrical supply and the converter that steps high voltage down for the car’s low-voltage systems. In a rear-engined car, finding room for those boxes is part of the engineering, not a detail to sort out after the engine is designed.",
+          "The clever part of this hybrid is how many pieces have more than one job. The turbo’s motor can put energy in or take it out. The gearbox motor can help the engine pull, then act as a generator as the car slows. Take either one out of the picture and you’d have to find other ways to do several jobs."
         ]
       }
     ],
