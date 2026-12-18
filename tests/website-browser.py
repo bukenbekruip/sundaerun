@@ -33,7 +33,9 @@ async def main():
     await p.wait_for_function("()=>document.querySelector('#car-image').dataset.variant==='m3:blue:sr-01'&&document.querySelector('#scene').getAttribute('aria-busy')==='false'",polling=100)
     await p.locator('#club-open').click();await p.locator('#brand-website').click()
     await expect(p).to_have_url(BASE+RETURN_PATH);check(True,f'{w}: game links back to the brand website')
-   await p.goto(BASE+SITE_PATH+'community.html');await p.locator('#signup-demo input[name="name"]').fill('Garage visitor');await p.locator('#signup-demo input[type="email"]').fill('visitor@example.com');await p.locator('#signup-demo button').click();await expect(p.locator('#signup-status')).to_contain_text('nothing was submitted');check(True,'Community form is clearly a local demo without submitting an email')
+   await p.goto(BASE+SITE_PATH+'index.html');await p.locator('.feature-card').filter(has_text='Read Issue 01').click();await expect(p.locator('#journal')).to_be_visible();await expect(p.locator('.jr-card')).to_have_count(5);check(True,'Home Culture feature opens Issue 01 directly')
+   await p.goto(BASE+SITE_PATH+'community.html#join');await expect(p.locator('#join h2')).to_contain_text('isn’t open yet');await expect(p.locator('#join form, #join input')).to_have_count(0);await expect(p.locator('#join a[href="events.html"]')).to_be_visible();await expect(p.locator('#join a[href="culture.html#journal"]')).to_be_visible();check(True,'Community clearly shows the signup is closed and links to live features')
+   await p.goto(BASE+SITE_PATH+'shop.html');await p.get_by_role('link',name='See community updates').click();await expect(p.locator('#join h2')).to_be_visible();check(True,'Shop launch updates work without suggesting checkout or collecting data')
    check(not r['page_errors'] and not r['http_errors'] and not r['console_errors'],'Website and game roundtrip have no page or HTTP errors')
    r['status']='passed'
   except Exception:

@@ -68,12 +68,11 @@ async def run(args):
             page = await context.new_page()
             await page.goto(args.base_url + 'community.html', wait_until='networkidle')
             await expect(page.locator('.nav')).to_be_visible()
-            await expect(page.locator('#signup-demo button')).to_be_disabled()
-            await page.locator('#signup-name').fill('Private Name')
-            await page.locator('#signup-email').fill('private@example.com')
-            await page.locator('#signup-email').press('Enter')
-            check(not any('Private' in url or 'private%40' in url or 'name=' in url for url in requests), 'No-script signup cannot send personal details in a URL')
-            check(page.url == args.base_url + 'community.html', 'No-script signup remains a local preview')
+            await expect(page.locator('#join')).to_contain_text('The newsletter isn’t open yet.')
+            await expect(page.locator('#join form, #join input')).to_have_count(0)
+            await expect(page.locator('#join a[href="culture.html#journal"]')).to_be_visible()
+            await expect(page.locator('#join a[href="events.html"]')).to_be_visible()
+            check(not any('signup-demo' in url for url in requests), 'Community provides no signup form or signup script without JavaScript')
             await context.close()
 
             # Audit both sides with the same axe version. This is an audit, not
