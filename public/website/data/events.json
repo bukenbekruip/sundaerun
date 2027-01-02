@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "refreshedAt": "2027-01-01T12:42:04.573Z",
+  "refreshedAt": "2027-01-02T11:22:55.352Z",
   "coverage": {
     "internationalSeries": [
       "f1",
@@ -21,8 +21,8 @@
       "url": "https://www.formula1.com/en/racing/2027",
       "scope": "international",
       "series": "f1",
-      "checkedAt": "2027-01-01T12:42:04.573Z",
-      "lastSuccessAt": "2027-01-01T12:42:04.573Z",
+      "checkedAt": "2027-01-02T11:22:55.352Z",
+      "lastSuccessAt": "2027-01-02T11:22:55.352Z",
       "status": "ok",
       "parsed": 24
     },
@@ -32,10 +32,10 @@
       "url": "https://www.motogp.com/en/calendar",
       "scope": "international",
       "series": "motogp",
-      "checkedAt": "2027-01-01T12:42:04.573Z",
-      "lastSuccessAt": "2026-12-31T12:12:50.796Z",
-      "status": "unavailable",
-      "parsed": 0
+      "checkedAt": "2027-01-02T11:22:55.352Z",
+      "lastSuccessAt": "2027-01-02T11:22:55.352Z",
+      "status": "ok",
+      "parsed": 15
     },
     {
       "id": "wrc",
@@ -43,9 +43,9 @@
       "url": "https://www.wrc.com/en/calendar",
       "scope": "international",
       "series": "wrc",
-      "checkedAt": "2027-01-01T12:42:04.573Z",
-      "lastSuccessAt": "2027-01-01T12:42:04.573Z",
-      "status": "ok",
+      "checkedAt": "2027-01-02T11:22:55.352Z",
+      "lastSuccessAt": "2027-01-02T11:22:55.352Z",
+      "status": "partial",
       "parsed": 15
     },
     {
@@ -54,8 +54,8 @@
       "url": "https://www.fiawec.com/",
       "scope": "international",
       "series": "wec",
-      "checkedAt": "2027-01-01T12:42:04.573Z",
-      "lastSuccessAt": "2027-01-01T12:42:04.573Z",
+      "checkedAt": "2027-01-02T11:22:55.352Z",
+      "lastSuccessAt": "2027-01-02T11:22:55.352Z",
       "status": "ok",
       "parsed": 9
     },
@@ -65,10 +65,10 @@
       "url": "https://www.motorsport.co.za/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2027-01-01T12:42:04.573Z",
-      "lastSuccessAt": "2026-12-26T10:55:33.992Z",
-      "status": "unavailable",
-      "parsed": 0
+      "checkedAt": "2027-01-02T11:22:55.352Z",
+      "lastSuccessAt": "2027-01-02T11:22:55.352Z",
+      "status": "ok",
+      "parsed": 111
     },
     {
       "id": "zwartkops",
@@ -76,8 +76,8 @@
       "url": "https://www.zwartkops.co.za/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2027-01-01T12:42:04.573Z",
-      "lastSuccessAt": "2027-01-01T12:42:04.573Z",
+      "checkedAt": "2027-01-02T11:22:55.352Z",
+      "lastSuccessAt": "2027-01-02T11:22:55.352Z",
       "status": "ok",
       "parsed": 4
     },
@@ -87,10 +87,10 @@
       "url": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
       "scope": "south-africa",
       "series": "",
-      "checkedAt": "2027-01-01T12:42:04.573Z",
-      "lastSuccessAt": "2026-12-31T12:12:50.796Z",
-      "status": "unavailable",
-      "parsed": 0
+      "checkedAt": "2027-01-02T11:22:55.352Z",
+      "lastSuccessAt": "2027-01-02T11:22:55.352Z",
+      "status": "ok",
+      "parsed": 7
     }
   ],
   "events": [
@@ -112,7 +112,47 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "2d68fcd764c9eb1241fdbc3b",
+      "title": "CREVENTIC 24 HOUR",
+      "startDate": "2027-01-08",
+      "endDate": "2027-01-09",
+      "venue": "KYALAMI GRAND PRIX CIRCUIT",
+      "city": "",
+      "province": "Gauteng",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/creventic-24-hour-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "fd801083207910be133b420e",
+      "title": "CAPE HELL DRIVERS CLUB CHAMPIONSHIP",
+      "startDate": "2027-01-09",
+      "endDate": "2027-01-09",
+      "venue": "KILLARNEY CAPE TOWN",
+      "city": "",
+      "province": "Western Cape",
+      "country": "ZA",
+      "organizer": "SSP – CHD",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/cape-hell-drivers-club-championship-6/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "2164c51b4c06cf272e0ee3b3",
@@ -132,7 +172,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "e4f754fa8939245354f1fbc0",
@@ -152,7 +192,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "465bef77224c07fdfdea49c9",
@@ -172,7 +212,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "ca4ccc56a5b85c15be1a7f88",
@@ -192,7 +232,47 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "dd691a594e7d90ca85987c53",
+      "title": "ROTAX KARTING",
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "venue": "ZWARTKOPS KART CIRCUIT",
+      "city": "",
+      "province": "Gauteng",
+      "country": "ZA",
+      "organizer": "RKC",
+      "category": "karting",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/rotax-karting-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "4e510f7d58686c16edd8d4f8",
+      "title": "VICTORY RW CLUB OVAL DIRT CHAMPIONSHIPS (16TH ANNUAL CURT ALCHIN MEMORIAL)",
+      "startDate": "2027-01-23",
+      "endDate": "2027-01-23",
+      "venue": "VICTORIA DRIVE, SCHOENMAKERSKOP, GQEBERHA",
+      "city": "",
+      "province": "Eastern Cape",
+      "country": "ZA",
+      "organizer": "DO4SA-VR",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/victory-rw-club-oval-dirt-championships-16th-annual-curt-alchin-memorial-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "de55b1995e07943e266484f7",
@@ -212,7 +292,27 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "6aa121a22b5374841aab75c4",
+      "title": "PASSION FOR SPEED",
+      "startDate": "2027-01-29",
+      "endDate": "2027-01-30",
+      "venue": "ZWARTKOPS RACEWAY",
+      "city": "",
+      "province": "Gauteng",
+      "country": "ZA",
+      "organizer": "ZOC",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/passion-for-speed-8/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "11b99254dc1dc85a8c7f1022",
@@ -232,7 +332,287 @@
       "sourceId": "zwartkops",
       "sourceName": "Zwartkops Raceway",
       "sourceUrl": "https://www.zwartkops.co.za/events/",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "68a5f9bfb3bfc83a82d1d83a",
+      "title": "FKR CLUB KARTING",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "venue": "FORMULA K KART CIRCUIT",
+      "city": "",
+      "province": "Gauteng",
+      "country": "ZA",
+      "organizer": "FK",
+      "category": "karting",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/fkr-club-karting-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "a3536c23bfec48918a67b48e",
+      "title": "MAHEM RACEWAY - SA VS UK ZETEC TOUR",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "venue": "MAHEM RACEWAY, ZANDFONTEIN, PRETORIA, GP",
+      "city": "",
+      "province": "Gauteng",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/mahem-raceway-sa-vs-uk-zetec-tour-3/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "98a5db9abd720204d8957ebe",
+      "title": "PEOTR CLUB OVAL DIRT CHAMPIONSHIP",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "venue": "MISSION ROAD, GREENBUSHES, GQEBERHA",
+      "city": "",
+      "province": "Eastern Cape",
+      "country": "ZA",
+      "organizer": "DO4SA-PEOTR",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/peotr-club-oval-dirt-championship-11/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "2792807c0d3fcedf0e45490b",
+      "title": "ROCK MANIA",
+      "startDate": "2027-01-30",
+      "endDate": "2027-01-30",
+      "venue": "ROCK RACEWAY, 18 MAIN REEF RD, BRAKPAN",
+      "city": "",
+      "province": "Gauteng",
+      "country": "ZA",
+      "organizer": "SSP-ROCK RW",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/rock-mania-3/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "3b5277c9f8d7933a5b13f7b1",
+      "title": "KZN KART CLUB CHAMPIONSHIP",
+      "startDate": "2027-01-31",
+      "endDate": "2027-01-31",
+      "venue": "IDUBE RACEWAY",
+      "city": "",
+      "province": "KwaZulu-Natal",
+      "country": "ZA",
+      "organizer": "KZNKC",
+      "category": "karting",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/kzn-kart-club-championship-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "742fc63aa7728de5667f765d",
+      "title": "AG CAPITAL KILLARNEY REVIVAL",
+      "startDate": "2027-02-05",
+      "endDate": "2027-02-07",
+      "venue": "KILLARNEY INTERNATIONAL RACEWAY",
+      "city": "",
+      "province": "Western Cape",
+      "country": "ZA",
+      "organizer": "WPMC",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/ag-capital-killarney-revival-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "efde420ca4a8a903d323560e",
+      "title": "BOR REGIONAL OVAL DIRT",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "venue": "SUMMERPRIDE SHOWGROUNDS, EAST LONDON, EC",
+      "city": "",
+      "province": "Eastern Cape",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/bor-regional-oval-dirt-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "77714425938664a3f07521b3",
+      "title": "BORDER MX CLUB CHAMPIONSHIP",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "venue": "BORDER MX TRACK",
+      "city": "",
+      "province": "Eastern Cape",
+      "country": "ZA",
+      "organizer": "BORDER MX",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/border-mx-club-championship-34/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "affe1a56d1c0419c2c108fc8",
+      "title": "POLOKWANE OVAL CLUB CHAMPIONSHIP",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "venue": "POLOKWANE, LP",
+      "city": "",
+      "province": "Limpopo",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/polokwane-oval-club-championship-3/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "25742b88aa15d96f55dad3bb",
+      "title": "RICHARDS BAY - SA VS UK ZETEC TOUR",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "venue": "CERAMIC CURVE, RICHARDS BAY CENTRAL, RICHARDS BAY, KZN",
+      "city": "",
+      "province": "KwaZulu-Natal",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/richards-bay-sa-vs-uk-zetec-tour-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "5c2a06a9f77372632bb80fe9",
+      "title": "RIETKUIL RACEWAY CLUB CHAMPIONSHIP",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "venue": "RIETKUIL RACEWAY",
+      "city": "",
+      "province": "Mpumalanga",
+      "country": "ZA",
+      "organizer": "SSP-RIETKUIL RW",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/rietkuil-raceway-club-championship/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "3cb783482fab67a52b50235c",
+      "title": "ULTIMATE OUTLAWS CLUB CHAMPIONSHIP",
+      "startDate": "2027-02-06",
+      "endDate": "2027-02-06",
+      "venue": "ULTIMATE OUTLAWS, LEEUWKUIL, VEREENIGING",
+      "city": "",
+      "province": "Gauteng",
+      "country": "ZA",
+      "organizer": "SSP-ULTIMATE RW",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/ultimate-outlaws-club-championship-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "5a43607aeb9554d54fc432e1",
+      "title": "SAES ENDURANCE",
+      "startDate": "2027-02-12",
+      "endDate": "2027-02-14",
+      "venue": "ALDO SCRIBANTE, EC",
+      "city": "",
+      "province": "Eastern Cape",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/saes-endurance-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "cbd180583568a45c5535a544",
+      "title": "BIESIESVLEI 300",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-20",
+      "venue": "BIESIESVLEI",
+      "city": "",
+      "province": "North West",
+      "country": "ZA",
+      "organizer": "ORSA",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/biesiesvlei-300-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "3cb18286b3913e1b859156e7",
@@ -252,7 +632,127 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "abd8231aa4bb52e5fd05213a",
+      "title": "BORC MOTOCROSS CLUB CHAMPIONSHIP RND 1",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "venue": "BLOEMFONTEIN MX TRACK, FS",
+      "city": "",
+      "province": "Free State",
+      "country": "ZA",
+      "organizer": "",
+      "category": "bikes",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/borc-motocross-club-championship-rnd-1/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "0d48ac931b91fa4d4c6ba5cd",
+      "title": "CAPE HELL DRIVERS CHAMPIONSHIP",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "venue": "KILLARNEY CAPE TOWN, WP",
+      "city": "",
+      "province": "Western Cape",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/cape-hell-drivers-championship-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "caf3ce4d67ba6246ce433c6b",
+      "title": "GEORGE MC CLUB OVAL DIRT CHAMPIONSHIP",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "venue": "GEORGE SHOWGROUNDS, GEORGE",
+      "city": "",
+      "province": "Western Cape",
+      "country": "ZA",
+      "organizer": "DO4SA-GEORGE",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/george-mc-club-oval-dirt-championship-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "4fd69a7beb4c8139075f6302",
+      "title": "MAHEM RACEWAY - SA VS UK ZETEC TOUR",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "venue": "MAHEM RACEWAY, ZANDFONTEIN, PRETORIA, GP",
+      "city": "",
+      "province": "Gauteng",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/mahem-raceway-sa-vs-uk-zetec-tour-4/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "158b52f97e3278f8aa0fb72a",
+      "title": "NR ROTAX KARTING",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "venue": "ZWARTKOPS KART CIRCUIT, GP",
+      "city": "",
+      "province": "Gauteng",
+      "country": "ZA",
+      "organizer": "",
+      "category": "karting",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/nr-rotax-karting-8/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "f9cc6dcc8b6f6e569f4f6a8d",
+      "title": "ROCK RACEWAY CLUB CHAMPIONSHIP",
+      "startDate": "2027-02-13",
+      "endDate": "2027-02-13",
+      "venue": "ROCK RACEWAY, 18 MAIN REEF RD, BRAKPAN, GP",
+      "city": "",
+      "province": "Gauteng",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/rock-raceway-club-championship-8/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "757246969c4f277153e31500",
@@ -272,7 +772,227 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "30ce87a887116911ea707df0",
+      "title": "POWERSERIES",
+      "startDate": "2027-02-19",
+      "endDate": "2027-02-20",
+      "venue": "KILLARNEY INTERNATIONAL RACEWAY, WC",
+      "city": "",
+      "province": "Western Cape",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/powerseries-31/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "a26e60a3cac76309476219a4",
+      "title": "HISTORIC INLAND TOUR",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "venue": "REDSTAR RACEWAY",
+      "city": "",
+      "province": "Mpumalanga",
+      "country": "ZA",
+      "organizer": "RSR",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/historic-inland-tour-25/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "c2835be004e7948ac0112296",
+      "title": "ROVER MX CLUB CHAMPIONSHIP",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "venue": "ROVER MX TRACK",
+      "city": "",
+      "province": "Eastern Cape",
+      "country": "ZA",
+      "organizer": "ROVER",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/rover-mx-club-championship-23/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "23613893887bb507ba9678b0",
+      "title": "VICTORY RW CLUB OVAL DIRT CHAMPIONSHIP",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "venue": "VICTORIA DRIVE, SCHOENMAKERSKOP, GQEBERHA",
+      "city": "",
+      "province": "Eastern Cape",
+      "country": "ZA",
+      "organizer": "DO4SA-VR",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/victory-rw-club-oval-dirt-championship-8/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "4f1348f96a7a859474317da6",
+      "title": "WC REGIONAL MX & ZONE 7 CLUB MX CHAMPIONSHIP",
+      "startDate": "2027-02-20",
+      "endDate": "2027-02-20",
+      "venue": "ZONE 7 MX TRACK",
+      "city": "",
+      "province": "Western Cape",
+      "country": "ZA",
+      "organizer": "ZONE 7",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/wc-regional-mx-zone-7-club-mx-championship-23/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "41e61db57b196861e6d13de7",
+      "title": "NATIONAL MOTOCROSS CHAMPIONSHIP, RND 1",
+      "startDate": "2027-02-26",
+      "endDate": "2027-02-27",
+      "venue": "ZONE 7 MX TRACK",
+      "city": "",
+      "province": "Western Cape",
+      "country": "ZA",
+      "organizer": "ZONE 7",
+      "category": "bikes",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/national-motocross-championship-rnd-1-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "66df674f3f735b96d44871fe",
+      "title": "REGIONAL EXTREME FESTIVAL",
+      "startDate": "2027-02-26",
+      "endDate": "2027-02-27",
+      "venue": "ZWARTKOPS RACEWAY, GP",
+      "city": "",
+      "province": "Gauteng",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/regional-extreme-festival-28/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "67caff21880dc5654b9a4414",
+      "title": "AMSC REGIONAL & CLUB SERIES",
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "venue": "ALDO SCRIBANTE, EC",
+      "city": "",
+      "province": "Eastern Cape",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/amsc-regional-club-series-27/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "91f920f29f0223577dade919",
+      "title": "FS REGIONAL & SPS CLUB OVAL DIRT CHAMPIONSHIPS",
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "venue": "SCHOEMANSPARK SPEEDWAY, MAZELSPOORT ROAD, BLOEMFONTEIN, FS",
+      "city": "",
+      "province": "Free State",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/fs-regional-sps-club-oval-dirt-championships-8/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "c88c1296309ceea937f44aad",
+      "title": "KZNRRC SUPER SPRINT SERIES & ENDURANCE RACE",
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "venue": "DEZZI RACEWAY, KZN",
+      "city": "",
+      "province": "KwaZulu-Natal",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/kznrrc-super-sprint-series-endurance-race-2/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
+    },
+    {
+      "id": "fdaceffc4c9d0bd806fc588e",
+      "title": "PEOTR CLUB OVAL DIRT CHAMPIONSHIP",
+      "startDate": "2027-02-27",
+      "endDate": "2027-02-27",
+      "venue": "MISSION ROAD, GREENBUSHES, GQEBERHA, EC",
+      "city": "",
+      "province": "Eastern Cape",
+      "country": "ZA",
+      "organizer": "",
+      "category": "racing",
+      "scope": "south-africa",
+      "series": "",
+      "status": "scheduled",
+      "url": "https://www.motorsport.co.za/event/peotr-club-oval-dirt-championship-12/",
+      "sourceId": "msa",
+      "sourceName": "Motorsport South Africa",
+      "sourceUrl": "https://www.motorsport.co.za/events/",
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "62e5c97be0fec065e80df66b",
@@ -292,7 +1012,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "3331f26d381d548f8caf6985",
@@ -312,7 +1032,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "bc4ede99221f794f84faca74",
@@ -332,7 +1052,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "2c7ff7052f12bcfeb2ce8ae1",
@@ -352,7 +1072,7 @@
       "sourceId": "bmw-club",
       "sourceName": "BMW Clubs Africa — South African events",
       "sourceUrl": "https://www.bmwclubs.africa/bmw-clubs-africa/events/",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "5c20a8bbc943f7aec64679f6",
@@ -372,7 +1092,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "6d73d893b828a3f321c5a920",
@@ -392,7 +1112,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "f5a644dd74acb99b2a4dba54",
@@ -412,7 +1132,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "f083f4defc18f45ca777365c",
@@ -432,7 +1152,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "874157e77270b1e676a74edc",
@@ -452,7 +1172,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "d9d89bc8022abfd696f7cccc",
@@ -472,7 +1192,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "74479704522d3d3beb200468",
@@ -492,7 +1212,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "c2d5207aa554e8e370eb0f39",
@@ -512,7 +1232,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "e90e9dbefa817ad40d924191",
@@ -532,7 +1252,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "7cb99364b78fab71d5eff484",
@@ -552,7 +1272,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "134c1fa3204f8b58d0cd13f6",
@@ -572,7 +1292,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "2c71db27feb8edfae3e4e665",
@@ -592,7 +1312,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "f7406802459b35b6ea4bb826",
@@ -612,7 +1332,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "160cfa3534b64dd242eb8b25",
@@ -632,7 +1352,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "fa5124237da60f107fc154a2",
@@ -652,7 +1372,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "b3bfe703df50c87f6c0a596b",
@@ -672,7 +1392,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "137f499a84dd8748b26798bd",
@@ -692,7 +1412,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "e13bc11a0537ae9870265d60",
@@ -712,7 +1432,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "74196d0bb3f8006aeaee74f2",
@@ -732,7 +1452,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "4cccd5ab408b17605be2ffd7",
@@ -752,7 +1472,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "69e1f564a72570e54c8dba68",
@@ -772,7 +1492,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "418f2c27cad5fc533433a7ed",
@@ -792,7 +1512,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "c64be7ca9a5975438e5a3878",
@@ -812,7 +1532,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "67ea7cad87a56caa51cce473",
@@ -832,7 +1552,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "bf3c306b2ff7990f1e85706b",
@@ -852,7 +1572,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "da346a6f1fbb951f1f858475",
@@ -872,7 +1592,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "10947cf932c93ba68c0d92cc",
@@ -892,7 +1612,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "85057477a28d86ca618ce433",
@@ -912,7 +1632,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "779b173dd65e668e9a07daa2",
@@ -932,7 +1652,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "0544f4f091183a0ff2bdc733",
@@ -952,7 +1672,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "7238e019a9e6f45e9650babc",
@@ -972,7 +1692,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "94947138371c63e02b0a3f55",
@@ -992,7 +1712,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "d3fb6f3101266de095edf58e",
@@ -1012,7 +1732,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "cf84604143022dde99faafd0",
@@ -1032,7 +1752,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "a884d605dcf046414da7639f",
@@ -1052,7 +1772,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "40e5139131af9c270ca39610",
@@ -1072,11 +1792,11 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "c2b27c3dd603eda438509b8f",
-      "title": "FORMULA 1 PIRELLI GRAN PREMIO D'ITALIA 2027",
+      "title": "FORMULA 1 PIRELLI GRAN PREMIO D’ITALIA 2027",
       "startDate": "2027-09-03",
       "endDate": "2027-09-05",
       "venue": "Round 14",
@@ -1092,7 +1812,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "92824f1575d4c170997315ec",
@@ -1112,7 +1832,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "0c25dbf8857ca6a7c6cc620a",
@@ -1132,7 +1852,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "e1334c55bb7c2e5e84d3dc90",
@@ -1152,7 +1872,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "0c69e7b42c55e858f605aa01",
@@ -1172,7 +1892,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "f7280c4d5ac4432647a22066",
@@ -1192,7 +1912,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "d6810c5187f6bfb8e2172e40",
@@ -1212,7 +1932,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "a62209f93e2e69188f2c3466",
@@ -1232,7 +1952,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "6cbecfdca1e839d18c4c6c24",
@@ -1252,7 +1972,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "1f106dd32edf45f882cf7b1d",
@@ -1272,7 +1992,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "a17adebe9fad8b36c3a81efc",
@@ -1292,7 +2012,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "57a15e83812f44791d1f0fdb",
@@ -1312,7 +2032,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "a475e00eb469b2ab2307bdff",
@@ -1332,7 +2052,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "46e4be02b8e18799ca9ea466",
@@ -1352,7 +2072,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "d24eb59b516979b7c9931713",
@@ -1372,7 +2092,7 @@
       "sourceId": "wec",
       "sourceName": "FIA World Endurance Championship",
       "sourceUrl": "https://www.fiawec.com/",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "b1b7aac18380dd5fe9c27f28",
@@ -1392,7 +2112,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "0c5f4b053dbfa6dfcc9dcd50",
@@ -1412,7 +2132,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "a64c18c19bdb021edeb800ac",
@@ -1432,7 +2152,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "e1c4dca5b975e6e043f836a3",
@@ -1452,7 +2172,7 @@
       "sourceId": "wrc",
       "sourceName": "World Rally Championship",
       "sourceUrl": "https://www.wrc.com/en/calendar",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "38713f03e57663409a1b9dc1",
@@ -1472,7 +2192,7 @@
       "sourceId": "motogp",
       "sourceName": "MotoGP",
       "sourceUrl": "https://www.motogp.com/en/calendar",
-      "verifiedAt": "2026-12-31T12:12:50.796Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "eb0ed3be5c119128ff0de62f",
@@ -1492,7 +2212,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     },
     {
       "id": "9764a46f18c40800d2a62875",
@@ -1512,7 +2232,7 @@
       "sourceId": "f1",
       "sourceName": "Formula 1",
       "sourceUrl": "https://www.formula1.com/en/racing/2027",
-      "verifiedAt": "2027-01-01T12:42:04.573Z"
+      "verifiedAt": "2027-01-02T11:22:55.352Z"
     }
   ]
 }
